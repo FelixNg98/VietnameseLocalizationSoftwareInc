@@ -1,0 +1,403 @@
+Furniture
+    {
+    Elevator
+        [
+        "Thang máy"
+        "Đặt các thang máy chồng lên nhau để kết nối các phòng ở những tầng khác nhau"
+        ]
+    BigElevator                  [ "Thang máy lớn"; "" ]
+    BiggerElevator               [ "Thang máy cực lớn"; "" ]
+    ElevatorShaft                [ "Giếng thang máy"; "Cho phép thang máy bỏ qua một tầng, sao lại không chứ?" ]
+    BigElevatorShaft             [ "Giếng thang máy lớn"; "" ]
+    BiggerElevatorShaft          [ "Giếng thang máy cực lớn"; "" ]
+    Stairs                       [ "Cầu thang"; "" ]
+    LeftQuarterTurnStairs        [ "Cầu thang rẽ trái 90 độ"; "" ]
+    RightQuarterTurnStairs       [ "Cầu thang rẽ phải 90 độ"; "" ]
+    LeftTurnStairs               [ "Cầu thang rẽ trái 180 độ"; "" ]
+    RightTurnStairs              [ "Cầu thang rẽ phải 180 độ"; "" ]
+    Table                        [ "Bàn"; "Đặt đồ lên trên và xếp ghế xung quanh" ]
+    CornerTable                  [ "Bàn góc"; "" ]
+    GlassTable                   [ "Bàn kính"; "Tận hưởng cảnh nhìn xuống đôi chân của bạn khi làm việc"; "Khung" ]
+    2mEndTable                   [ "Bàn phụ 2m"; "Gần như hình tròn" ]
+    3mEndTable                   [ "Bàn phụ 3m"; "Tròn hơn nữa" ]
+    Desk                         [ "Bàn làm việc"; "" ]
+    MordernDesk                  [ "Bàn làm việc hiện đại"; "" ]
+    AdjustableDesk               [ "Bàn nâng hạ"; "" ]
+    CheapChair                   [ "Ghế nhựa"; "Chiếc ghế nhựa ngồi chẳng thoải mái chút nào"; "Mặt ghế"; "Chân đỡ" ]
+    DiningChair                  [ "Ghế ăn"; "Cho mọi nhu cầu ngồi không liên quan đến văn phòng" ]
+    OfficeChair
+        [
+        "Ghế văn phòng"
+        "Ghế bọc nệm êm ái, chỉ là không có bánh xe thôi"
+        "Mặt ghế"
+        "Tựa lưng"
+        "Chân đỡ"
+        ]
+    ExecutiveChair               [ "Ghế giám đốc"; "Để trải nghiệm ngồi ghế ở mức tối đa"; "Mặt ghế"; "Tựa lưng"; "Chân đỡ" ]
+    ErgoChair                    [ "Ghế công thái học"; ""; "Mặt ghế"; "Khung" ]
+    YogaBall                     [ "Bóng tập yoga"; "" ]
+    WaitingChairs                [ "Ghế chờ"; ""; "Khung"; "Mặt ghế" ]
+    Couch                        [ "Ghế sofa"; "Phòng Khách Inc." ]
+    ModernCouch                  [ "Ghế sofa hiện đại"; "" ]
+    LeatherCouch                 [ "Ghế sofa da"; "" ]
+    Bench                        [ "Ghế băng"; "Chỉ là một cái ghế băng" ]
+    Shelf                        [ "Kệ"; "" ]
+    SmallHeater                  [ "Máy sưởi nhỏ"; "Thiết bị sưởi giản dị cho nhu cầu văn phòng cơ bản" ]
+    CeilingFan
+        [
+        "Quạt trần"
+        "Chiếc quạt trần tiện lợi, không chỉ trông ngầu mà còn làm mát phòng! Có thể gây ồn."
+        "Đế"
+        "Cánh quạt"
+        ]
+    ElectricRadiator             [ "Lò sưởi điện"; "Một cái máy nướng bánh mì cho văn phòng của bạn" ]
+    ACUnit                       [ "Điều hòa treo tường"; "Thiết bị này sẽ làm mát một phòng duy nhất"; "Vỏ"; "Quạt" ]
+    CentralHeating
+        [
+        "Nồi hơi gas"
+        "Hệ thống sưởi trung tâm công nghiệp giúp làm ấm toàn bộ tòa nhà bằng khí gas giá rẻ"
+        "Tấm"
+        "Bình chứa"
+        "Đế"
+        ]
+    Heatpump
+        [
+        "Bơm nhiệt"
+        "Hệ thống sưởi trung tâm công nghiệp giúp làm ấm toàn bộ tòa nhà bằng điện"
+        ]
+    RoofAC
+        [
+        "Điều hòa mái"
+        "Hệ thống làm mát trung tâm công nghiệp giúp làm mát toàn bộ tòa nhà"
+        ]
+    Radiator
+        [
+        "Bộ tản nhiệt"
+        "Hệ thống sưởi trung tâm sẽ bơm nước nóng qua thứ này để làm ấm phòng"
+        ]
+    LargeRadiator                [ "Bộ tản nhiệt lớn"; "" ]
+    Ventilation
+        [
+        "Cửa thông gió"
+        "Hệ thống làm mát trung tâm sẽ đẩy khí lạnh qua thứ này để làm mát phòng"
+        ]
+    CeilingAC                    [ "Điều hòa âm trần"; "" ]
+    HeatingFloorGrill            [ "Lưới sưởi sàn"; "" ]
+    CoolingFloorGrill            [ "Lưới làm mát sàn"; "" ]
+    Industrialventilation
+        [
+        "Quạt thông gió công nghiệp"
+        "Chiếc quạt này được thiết kế để làm mát phòng máy chủ, nghĩa là không dành cho người"
+        "Đế"
+        "Cánh quạt"
+        ]
+    OldComputer                  [ "Máy tính cũ"; "Nhiều điểm ảnh hơn số ngón tay trên một bàn tay!" ]
+    90sComputer                  [ "Máy tính thập niên 90"; "" ]
+    Laptop                       [ "Laptop"; "" ]
+    ModernComputer
+        [
+        "Máy tính hiện đại"
+        "Máy tính hiện đại cho mọi nhu cầu máy tính hiện đại của bạn"
+        ]
+    RGBComputer
+        [
+        "Máy tính RGB"
+        "Tặng kèm miễn phí một chiếc máy tính khi bạn mua cả đống đèn LED RGB"
+        "LED"
+        "Đế"
+        "Phím"
+        ]
+    HoloComputer
+        [
+        "Máy tính Holo"
+        "Chào mừng đến với tương lai! Nơi mọi thứ hơi bất tiện hơn một chút"
+        "Ảnh nổi"
+        "Đế"
+        ]
+    Cubiclewall                  [ "Vách ngăn"; "" ]
+    TrashCan
+        [
+        "Thùng rác"
+        "Chỉ mất 10 năm để tựa game quản lý văn phòng này chịu thêm thùng rác"
+        ]
+    Lamp
+        [
+        "Đèn"
+        "Đảm bảo nhân viên nhìn thấy đường khi làm việc muộn hoặc khi bạn lười đặt cửa sổ"
+        "Chụp đèn"
+        "Chân đỡ"
+        "Ánh sáng"
+        ]
+    WallLamp                     [ "Đèn tường"; "" ]
+    DeskLamp
+        [
+        "Đèn bàn"
+        "Để cải thiện ánh sáng cục bộ"
+        "Nhựa"
+        "Kim loại"
+        "Ánh sáng"
+        ]
+    FloorLamp                    [ "Đèn cây"; "Phát sáng nhưng cũng hơi vướng đường"; "Chụp đèn"; "Chân đỡ" ]
+    OpenFloorLamp                [ "Đèn cây mở"; ""; "Chụp đèn"; "Chân đỡ" ]
+    TripodLamp                   [ "Đèn ba chân"; ""; "Chụp đèn"; "Chân đỡ"; "Khớp nối" ]
+    LightBar                     [ "Thanh đèn"; ""; "Đèn"; "Đế" ]
+    Fluorescentlamp
+        [
+        "Đèn huỳnh quang"
+        "Hoàn hảo để chiếu sáng những căn hầm u tối mà ít phải bảo trì, nhưng chẳng tốt cho việc gì khác"
+        "Chụp đèn"
+        "Chân đỡ"
+        "Ánh sáng"
+        ]
+    ThinHangingLamp              [ "Đèn thả mảnh"; ""; "Đế"; "Chân đỡ"; "Ánh sáng" ]
+    TriangleHangingLamp          [ "Đèn thả tam giác"; ""; "Đế"; "Chân đỡ"; "Ánh sáng" ]
+    OutdoorLamp
+        [
+        "Đèn ngoài trời"
+        "Chiếc đèn ấm cúng cho mọi nhu cầu không-bị-vấp-ngã-ngoài-trời-ban-đêm của bạn!"
+        "Đế"
+        ""
+        "Ánh sáng"
+        ]
+    FloorLight                   [ "Đèn sàn"; "" ]
+    FireAlarm
+        [
+        "Chuông báo cháy"
+        "Cảnh báo mọi người trong tòa nhà nếu có hỏa hoạn xảy ra trong cùng phòng"
+        ]
+    Sprinkler                    [ "Vòi phun chữa cháy"; "" ]
+    Securitycamera               [ "Camera an ninh"; "Cần có Bàn giám sát để sử dụng" ]
+    MiniFridge
+        [
+        "Tủ lạnh mini"
+        "Nơi để nhân viên tự cất đồ ăn riêng"
+        "Đế"
+        "Tay cầm"
+        ]
+    VendingMachine               [ "Máy bán hàng tự động"; "Máy sinh ra đồ ăn" ]
+    Fridge                       [ "Tủ lạnh"; "Tạo ra nguyên liệu cho đầu bếp nấu" ]
+    Stove                        [ "Bếp nấu"; "Đầu bếp sẽ dùng bếp để hâm nóng đồ ăn. Mỗi đầu bếp một bếp." ]
+    ServingTray
+        [
+        "Khay phục vụ"
+        "Đầu bếp sẽ chất đầy đồ ăn đã nấu xong lên khay để nhân viên ăn"
+        ]
+    ServingTable                 [ "Bàn phục vụ"; "" ]
+    InstantCoffee
+        [
+        "Cà phê hòa tan"
+        "Ngâm ít bột nâu vào nước nóng và hình như sau đó bạn sẽ thấy đỡ mệt hơn?"
+        "Bình"
+        "Tay cầm"
+        ]
+    Coffee                       [ "Máy pha cà phê"; "Máy pha cà phê bột tiêu chuẩn của bạn"; "Đế"; "Điểm nhấn" ]
+    EspressoMachine
+        [
+        "Máy pha Espresso"
+        "Mang lại cà phê chất lượng cao bằng cách gây ồn ào và ngốn cực nhiều nước, điện cùng chi phí bảo trì"
+        "Đế"
+        "Điểm nhấn"
+        ]
+    Toilet                       [ "Bồn cầu"; "Máy xử lý chất thải"; "Đế"; "Bệ ngồi" ]
+    Sink                         [ "Bồn rửa tay"; "" ]
+    Shower                       [ "Vòi sen"; "" ]
+    WaterCooler                  [ "Cây nước nóng lạnh"; "Nơi để nhân viên giao lưu trò chuyện" ]
+    Painting                     [ "Tranh treo tường"; "Một bức tranh sến sẩm giúp văn phòng thêm sinh động" ]
+    Image                        [ "Hình ảnh"; "Thêm tác phẩm nghệ thuật của riêng bạn vào game!" ]
+    DeskImage                    [ "Khung ảnh để bàn"; "" ]
+    HardwareDisplay              [ "Giá trưng bày phần cứng"; "" ]
+    AcousticFoam                 [ "Mút tiêu âm"; "" ]
+    AcousticDiamondPanel         [ "Tấm tiêu âm hình thoi"; "" ]
+    AcousticHexPanel             [ "Tấm tiêu âm lục giác"; "" ]
+    TV                           [ "TV"; "" ]
+    Bookshelf                    [ "Giá sách"; "Đầy đủ cả sách!" ]
+    Receptiondesk                [ "Bàn lễ tân"; "" ]
+    SecurityDesk                 [ "Bàn bảo vệ"; "Đặt ở vị trí chiến lược để đạt hiệu quả tốt nhất" ]
+    SurveillanceDesk
+        [
+        "Bàn giám sát"
+        "Cho phép một bảo vệ theo dõi bốn camera an ninh cùng lúc"
+        ]
+    ITDesk
+        [
+        "Trạm IT"
+        "Cho phép nhân viên hỗ trợ IT sửa thiết bị từ xa, đổi lại là không đạt mục tiêu số bước chân mỗi ngày"
+        ]
+    FloorPlant                   [ "Cây đặt sàn"; "Một chậu cây đặt sàn duyên dáng" ]
+    TablePlant                   [ "Cây để bàn"; "Cây bonsai ít đa giác" ]
+    TableCactus                  [ "Xương rồng để bàn"; "" ]
+    BigPlant
+        [
+        "Cây lớn"
+        "Chiếm khá nhiều diện tích, nhưng nhân viên đồng ý rằng nó bù lại bằng vẻ đẹp"
+        ]
+    SquareCarpet                 [ "Thảm vuông"; "" ]
+    CornerCarpet                 [ "Thảm góc"; "" ]
+    RoundedCarpet                [ "Thảm bo góc"; "" ]
+    InvRoundedCarpet             [ "Thảm bo góc ngược"; "" ]
+    BigCarpet                    [ "Thảm lớn"; "" ]
+    RoundCarpet                  [ "Thảm tròn"; "" ]
+    Smalltree                    [ "Cây nhỏ"; "" ]
+    Smallpinetree                [ "Cây thông nhỏ"; "" ]
+    MoneyTree
+        [
+        "Cây kim tiền"
+        "Một cách khác để đầu tư tiền của bạn (Mọi khoản thu đều chuyển vào tài khoản nước ngoài)"
+        ]
+    CozyTree                     [ "Cây ấm cúng"; "" ]
+    Clock                        [ "Đồng hồ"; "Cỗ máy thời gian! (Không phải máy thời gian thật đâu)" ]
+    SmallServer                  [ "Máy chủ nhỏ"; "Một máy tính bình thường, nhưng nhiều internet hơn" ]
+    MediumServer                 [ "Máy chủ vừa"; "Giống máy chủ nhỏ, nhưng vừa hơn" ]
+    TowerServer
+        [
+        "Máy chủ dạng tháp"
+        "Một tòa tháp hiệu năng cao (Không phải tòa tháp thật đâu)"
+        "Vỏ máy"
+        "Máy chủ"
+        ]
+    ServerRack                   [ "Tủ máy chủ"; "Nếu một chiếc máy tính là chưa đủ"; "Vỏ máy"; "Khung"; "Tay cầm" ]
+    BigServerRack
+        [
+        "Tủ máy chủ lớn"
+        "Khi bạn chẳng bao giờ thấy đủ máy chủ"
+        "Vỏ máy"
+        "Khung"
+        "Tay cầm"
+        ]
+    Phone                        [ "Điện thoại"; "Bạn sẽ gọi cho ai? Hỗ trợ!" ]
+    DrawingTablet
+        [
+        "Bảng vẽ điện tử"
+        "Dễ hơn nhiều so với việc tự tay nhập tọa độ từng điểm ảnh"
+        ]
+    Calculator                   [ "Máy tính bỏ túi"; "Máy tính bỏ túi là bạn thân nhất của lập trình viên" ]
+    Inbox
+        [
+        "Hộp thư đến"
+        "Giúp nhân viên làm việc ngăn nắp hơn, đặc biệt hữu ích với những người chưa từng nghe tới e-mail"
+        "Hộp"
+        ]
+    Headphones                   [ "Tai nghe"; "" ]
+    SmallProductPrinter
+        [
+        "Máy in sản phẩm nhỏ"
+        "Một máy in đĩa mềm nhỏ để in sản phẩm của bạn"
+        ]
+    MediumProductPrinter         [ "Máy in sản phẩm vừa"; "Một máy in đĩa cỡ vừa" ]
+    LargeProductPrinter
+        [
+        "Máy in sản phẩm lớn"
+        "In các bản sao nhỏ gọn hơn để người giao hàng mang được nhiều hơn"
+        ]
+    ComponentPrinter             [ "Máy in linh kiện"; "Sản xuất linh kiện phần cứng mới" ]
+    ComponentAssembler
+        [
+        "Máy lắp ráp linh kiện"
+        "Lắp ráp các linh kiện đã sản xuất. Có thể chứa {Constant:AssemblerMaxQueue} bộ lắp ráp trong hàng đợi"
+        ]
+    ComponentRecycler
+        [
+        "Máy tái chế linh kiện"
+        "Tái chế linh kiện từ các bộ lắp ráp chưa hoàn thành đi qua để tái sử dụng sau. {Warning:Chỉ nên đặt sau máy lắp ráp linh kiện cuối cùng}."
+        "Đế"
+        ]
+    ConveyorBelt                 [ "Băng chuyền"; "" ]
+    ConveyorBelt1                [ "Băng chuyền (Cấp 2)"; "" ]
+    ConveyorBelt2                [ "Băng chuyền (Cấp 3)"; "" ]
+    Ceiling-mountedConveyorBelt  [ "Băng chuyền treo trần"; "Di chuyển thùng hàng mà không cản đường nhân viên" ]
+    Ceiling-mountedConveyorBelt1 [ "Băng chuyền treo trần (Cấp 2)"; "" ]
+    Ceiling-mountedConveyorBelt2 [ "Băng chuyền treo trần (Cấp 3)"; "" ]
+    ConveyorRamp                 [ "Dốc băng chuyền"; "" ]
+    ConveyorSplitter             [ "Bộ chia băng chuyền"; "Chia thùng hàng đi vào theo tối đa 3 hướng" ]
+    Wall-mountedConveyorBelt     [ "Băng chuyền xuyên tường"; "Chuyển thùng hàng giữa các phòng" ]
+    Pallet                       [ "Pallet"; "Có thể chất tối đa 27 thùng sản phẩm" ]
+    PalletDropPoint
+        [
+        "Điểm thả pallet"
+        "Thả thùng hàng xuống pallet nếu băng chuyền bị tắc"
+        ]
+    PalletPickupPoint
+        [
+        "Điểm nhặt pallet"
+        "Nhặt thùng hàng từ pallet lên nếu băng chuyền trống"
+        ]
+    GaragePort
+        [
+        "Cửa kho bên trái"
+        "Gửi thùng hàng thẳng đến tận cửa nhà người giao hàng"
+        ]
+    GaragePortRight
+        [
+        "Cửa kho bên phải"
+        "Gửi thùng hàng thẳng đến tận cửa nhà người giao hàng"
+        ]
+    Helipad
+        [
+        "Sân đỗ trực thăng"
+        "Tự động phóng tới 108 thùng hàng lên tầng bình lưu với giá {Currency:6500} mỗi chuyến"
+        ]
+    BoxElevator                  [ "Thang nâng hàng"; "Chuyển thùng hàng giữa các tầng" ]
+    FoodInput
+        [
+        "Máy đóng gói đồ ăn"
+        "Nhận đồ ăn từ đầu bếp và phân phối đến căng-tin bằng băng chuyền"
+        "Đế"
+        ]
+    FoodOutput
+        [
+        "Máy phát đồ ăn"
+        "Lấy đồ ăn từ băng chuyền và phát cho nhân viên"
+        "Đế"
+        ]
+    CompanyLogo                  [ "Tên công ty"; ""; "Chữ"; "Viền"; "Bóng" ]
+    CompanyLogoBig               [ "Tên công ty lớn"; ""; "Chữ"; "Viền"; "Bóng" ]
+    CompanyLogoHigh              [ "Logo công ty cao"; ""; "Chữ"; "Viền"; "Bóng" ]
+    ActualCompanyLogo            [ "Logo công ty"; "" ]
+    ActualCompanyLogoBig         [ "Logo công ty lớn"; "" ]
+    SolarPanel
+        [
+        "Tấm pin mặt trời"
+        "Giảm bớt hóa đơn tiền điện và bán phần điện dư lại cho lưới điện với giá 25%"
+        ]
+    Battery                      [ "Pin lưu trữ"; "1 watt tiết kiệm được giá trị hơn 1 watt bán đi" ]
+    Windturbine                  [ "Tua-bin gió"; "Tạo ra điện từ không khí" ]
+    GoldBars                     [ "Thỏi vàng"; "" ]
+    GoldBarsLevel1               [ "Thỏi vàng cấp 1"; "" ]
+    GoldBarsLevel2               [ "Thỏi vàng cấp 2"; "" ]
+    SilverBars                   [ "Thỏi bạc"; "" ]
+    SilverBarsLevel1             [ "Thỏi bạc cấp 1"; "" ]
+    SilverBarsLevel2             [ "Thỏi bạc cấp 2"; "" ]
+    CopperBars                   [ "Thỏi đồng"; "" ]
+    CopperBarsLevel1             [ "Thỏi đồng cấp 1"; "" ]
+    CopperBarsLevel2             [ "Thỏi đồng cấp 2"; "" ]
+    FloorHole                    [ "Lỗ hổng"; "" ]
+    BestDesignerAward            [ "Giải Nhà thiết kế xuất sắc nhất"; "Làm chậm nhu cầu giao tiếp và căng thẳng trong phòng" ]
+    BestEmployerAward            [ "Giải Nhà tuyển dụng xuất sắc nhất"; "Làm chậm cơn đói và nhu cầu vệ sinh trong phòng" ]
+    BestProductAward             [ "Giải Sản phẩm xuất sắc nhất"; "Làm chậm sự xuống cấp nội thất trong phòng" ]
+    MostProfitableAward          [ "Giải Lợi nhuận cao nhất"; "Làm chậm sự tích tụ bụi bẩn trong phòng" ]
+    Standarddoor                 [ "Cửa thường"; "Chỉ là một cánh cửa..." ]
+    Casedopening                 [ "Khung cửa mở"; "" ]
+    Slidingglassdoor             [ "Cửa kính lùa"; "Cửa kiêm luôn cửa sổ" ]
+    Doubledoors                  [ "Cửa đôi"; "Nhiều cửa hơn cho mỗi lần mua cửa" ]
+    Doubleglassdoor              [ "Cửa kính đôi"; "" ]
+    Smallwindow                  [ "Cửa sổ nhỏ"; "Hoàn toàn vô dụng nếu đặt giữa hai phòng" ]
+    Largewindow                  [ "Cửa sổ lớn"; "Nếu bạn muốn thêm thật nhiều cửa sổ" ]
+    Widewindow                   [ "Cửa sổ rộng"; "Cho trải nghiệm màn ảnh rộng" ]
+    Smallprivatewindow           [ "Cửa sổ nhỏ riêng tư"; "Cho mọi nhu cầu nhà vệ sinh của bạn" ]
+    Archedgate                   [ "Cổng vòm"; "" ]
+    Opengate                     [ "Cổng mở"; "" ]
+    WallHole                     [ "Lỗ tường"; "" ]
+    }
+
+Stairs    "Cầu thang"
+Common    "Chung"
+Breakroom "Phòng nghỉ"
+Table     "Bàn"
+Sitting   "Chỗ ngồi"
+Reception "Lễ tân"
+Outdoors  "Ngoài trời"
+Utility   "Tiện ích"
+Bathroom  "Nhà vệ sinh"
+Kitchen   "Nhà bếp"
+Hole      "Lỗ hổng"
+Gate      "Cổng"

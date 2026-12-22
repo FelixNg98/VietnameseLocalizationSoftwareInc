@@ -1,0 +1,821 @@
+Tutorial
+    {
+    SHARED1                 "Để bắt đầu phát triển phần mềm, các nhà thiết kế cần soạn thảo một tài liệu thiết kế. Tài liệu này mô tả cách phần mềm nên được phát triển và cấu trúc ra sao, để đảm bảo mọi người đều hiểu rõ mục tiêu chung.
+	
+Giai đoạn thiết kế được chia thành các vòng lặp. Mỗi vòng lặp giúp tăng chất lượng cuối cùng tiềm năng và giảm tốc độ phát sinh cũng như số lượng lỗi trong dự án. Có 2 cách để xử lý giai đoạn thiết kế:
+	•Bạn có thể hoàn thành 1 vòng lặp rồi xử lý mọi vấn đề trong giai đoạn phát triển
+	•Bạn có thể hoàn thành tất cả các vòng lặp để giảm bớt vấn đề trong giai đoạn phát triển
+	
+Cách thứ nhất rất hiệu quả nhưng khiến bạn khó ước tính thời gian phát triển, tuy nhiên cách thứ hai chắc chắn sẽ kéo dài giai đoạn thiết kế theo cấp số nhân.
+
+Nhấn {H:continue} để tiếp tục hướng dẫn."
+    SHARED2                 "Khi thực hiện đánh giá, bạn phải chọn số lượng lượt đánh giá mong muốn. Càng nhiều lượt đánh giá, độ chính xác càng cao.
+			
+Bạn cũng phải quyết định ai sẽ thực hiện đánh giá, điều này ảnh hưởng đến chi phí cuối cùng.
+
+Cuối cùng, bạn phải chọn những phần nào của phần mềm sẽ được đánh giá. Nếu bạn đã đạt điểm cao ở một lần đánh giá trước đó, bạn có thể tiết kiệm thời gian và tiền bạc bằng cách bỏ qua các phần đó trong lần đánh giá này.
+
+Nhấn {H:OK} khi bạn đã sẵn sàng tiếp tục."
+    SHARED3                 "Các bài đánh giá sẽ lần lượt gửi về theo thời gian. Bạn có thể kết thúc sớm nếu muốn, nhưng nếu cần độ chính xác cao, bạn nên đợi cho đến khi nhận đủ toàn bộ đánh giá.
+
+Lưu ý rằng đánh giá sẽ dựa trên phiên bản của dự án tại thời điểm bạn nhấn nút đánh giá, vì vậy mọi thay đổi sau đó sẽ không được tính vào.
+			
+Nhấn nút {H:End} trên cửa sổ đánh giá khi thanh tiến trình đã đầy."
+    SHARED4                 "Nếu điểm đánh giá chưa đạt kỳ vọng, bạn có thể nhấn nút lặp lại để tạm dừng phát triển và để các nhà thiết kế chỉnh sửa lại tài liệu thiết kế. Việc này sẽ khắc phục các thiếu sót nhưng cũng làm lùi nhẹ tiến độ dự án.
+
+Nếu đã hài lòng với điểm số, bạn chỉ cần đóng cửa sổ đánh giá và tiếp tục phát triển."
+    SHARED5                 "Nhấn {KeyBind:MultipleSelect} lên đồ vật, phòng hoặc nhân viên sẽ cho phép bạn chọn nhiều đối tượng cùng lúc, sau đó bạn có thể nhấn {KeyBind:ContextMenu} ở bất kỳ đâu để mở menu ngữ cảnh. Bạn có thể giữ {KeyBind:SweepSelect} để chọn nhanh các đối tượng cùng loại hoặc nhấn {KeyBind:NormalSelection} và kéo chuột để chọn mọi thứ trong hình chữ nhật.
+
+Hãy thử chọn ít nhất 2 thứ trong game."
+    SHARED6                 "Hãy đặt một vài món nội thất vào phòng của bạn.
+
+Mua một chiếc bàn mới bằng cách nhấn vào nút {H:Furnish} hoặc tìm kiếm {H:table}."
+    SHARED7                 "Bây giờ hãy thêm một chiếc ghế. Ghế chỉ có thể đặt cạnh bàn.
+
+Lưu ý rằng một số nội thất như ghế và bàn có thể được thay thế bằng phiên bản khác sau khi đã đặt. Bạn có thể dùng menu ngữ cảnh để dễ dàng thay thế hàng loạt nội thất cùng lúc, ví dụ như chọn toàn bộ nội thất cùng loại trong các phòng đang chọn."
+    SHARED8                 "Cuối cùng hãy thêm một chiếc máy tính. Khi đặt máy tính, hãy nhấn giữ chuột tại vị trí muốn đặt, kéo chuột theo hướng bạn muốn màn hình quay về rồi thả nút chuột ra để đặt.
+
+Máy tính phải được đặt trên bàn và quay mặt về phía ghế."
+    SHARED9                 "Khi bạn đặt các bàn cạnh nhau mà không có đồ vật nào ở trên, chúng sẽ tự động được gộp thành nhóm. Các bàn gộp nhóm có thể dùng cho các cuộc họp. Để xem bàn nào đang gộp nhóm, chỉ cần chọn một chiếc bàn và cả nhóm sẽ sáng viền màu xanh dương.
+
+Việc kiểm soát độ ồn trong môi trường làm việc rất quan trọng, hãy thử bật lớp phủ âm thanh để xem món nội thất nào đang gây ồn."
+    SHARED10                "Nhà sáng lập của bạn không biết đói, cô đơn, cần đi vệ sinh hay khó chịu nói chung, nhưng nhân viên mới thuê thì có. Vì vậy hãy đảm bảo đặt ít nhất một máy bán hàng tự động, một bộ tản nhiệt, một quạt thông gió và một nhà vệ sinh riêng trước khi thuê nhân viên mới.
+
+Bật/tắt lớp phủ âm thanh để tiếp tục."
+    SHARED11                "Bây giờ, hãy gán căn phòng này cho một nhóm, nhân viên từ các nhóm khác sẽ không thể sử dụng hay thậm chí đi xuyên qua nó.
+
+Nhấp chuột phải vào căn phòng mới và chọn {H:Switch team}, có biểu tượng nhóm người. Một cửa sổ sẽ hiện ra, nhấn vào {H:Core} để gán phòng cho nhóm Core.
+
+Nhớ gán cả nhân viên vào nhóm nữa. Bạn có thể làm điều này bằng cách nhấn {KeyBind:ContextMenu} lên nhân viên và chọn {H:Switch team}, từ cửa sổ nhân viên hoặc trực tiếp trong cửa sổ tuyển dụng."
+    SHARED12                "Bắt đầu hướng dẫn bằng cách nhấn nút {H:Develop software} để mở tài liệu thiết kế."
+    SHARED13                "Tiếp tục bằng cách chuyển sang trang đầu tiên của tài liệu thiết kế nâng cao."
+    SHARED14                "Chào mừng đến với tài liệu thiết kế, trái tim của Software Inc. Đây là nơi bạn quyết định loại phần mềm mình muốn làm.
+
+Hãy bắt đầu bằng việc chọn một loại phần mềm.
+
+Nhấn tiếp tục để chuyển sang bước hướng dẫn tiếp theo."
+    SHARED15                "Nếu có sẵn, bạn có thể chọn một danh mục phần mềm. Mỗi danh mục của một loại phần mềm sẽ có thời gian phát triển, độ phổ biến, khả năng giữ chân người dùng, tính năng và đối tượng mục tiêu riêng."
+    SHARED16                "Sau đó hãy đặt tên. Bạn có thể tự nhập tên hoặc nhấn nút \"Name:\" để hệ thống tự tạo ngẫu nhiên."
+    SHARED17                "Bạn cũng có thể chọn giá bán. Nếu để trống ô giá, mức giá tốt nhất sẽ được tự động chọn dựa trên phần mềm và các tính năng bạn đã chọn. Bạn có thể nhấn nút Giá để đặt lại mức giá."
+    SHARED18                "Hãy xem qua các tính năng bạn có thể chọn cho sản phẩm. Mỗi tính năng đều tốn thời gian phát triển và đáp ứng những thị trường khác nhau.
+
+Phần mềm được chia thành các chuyên môn như 2D, 3D, Hệ thống, v.v. Mỗi chuyên môn hiển thị thành một khung trong bảng tính năng và chứa danh sách các tính năng phụ có thể thêm vào. Các tính năng phụ yêu cầu nhân viên của bạn phải có đủ số \"sao\" tương ứng với chuyên môn đó.
+
+Các tính năng tô đỏ là chưa khả dụng vì các nhóm phát triển bạn chọn chưa có nhân viên nào đạt đủ số sao yêu cầu."
+    SHARED19                "Tính năng 1 sao là những tính năng đơn giản giúp đáp ứng các thị trường con ở mức độ thấp
+
+Tính năng 2 sao hiệu quả hơn nhiều trong việc thỏa mãn đối tượng mục tiêu so với tính năng 1 sao, vì bạn nhận được nhiều giá trị hơn trên thời gian phát triển
+
+Tính năng 3 sao không trực tiếp đáp ứng đối tượng mục tiêu mà sẽ thay đổi phần mềm của bạn theo một cách nào đó"
+    SHARED20                "Như bạn có thể thấy, mỗi tính năng chính đều gắn với một cấp công nghệ. Các cấp công nghệ có thể được bạn hoặc công ty khác nghiên cứu qua từng năm.
+
+Theo sát cấp công nghệ mới nhất sẽ tăng sự hài lòng của đối tượng mục tiêu và khả năng tiếp thị sản phẩm, nhưng sẽ kéo dài thời gian phát triển cũng như phát sinh thêm chi phí nghiên cứu và bản quyền.
+
+Cần lưu ý rằng cấp công nghệ tối đa bị giới hạn bởi các công cụ cần thiết trong quá trình phát triển."
+    SHARED21                "Bạn có thể biến phần mềm thành hậu bản của một sản phẩm từng làm trước đây hoặc đã mua từ công ty khác. Hãy làm điều đó bằng cách nhấn nút {H:Original IP} và chọn một sản phẩm.
+
+Làm hậu bản sẽ giúp tăng hiệu quả tiếp thị và thay đổi kỳ vọng của người hâm mộ tùy theo thành công của các phiên bản trước.
+
+Những tính năng đã có trong sản phẩm tiền nhiệm sẽ được tô màu cam trong bảng tính năng vì chúng sẽ được phát triển nhanh hơn bình thường."
+    SHARED22                "Sản phẩm của bạn có thể phụ thuộc vào các loại phần mềm khác. Ví dụ, bạn cần một Trình chỉnh sửa 2D để làm game có đồ họa 2D, nếu không các họa sĩ sẽ không thể tạo ra tài nguyên đồ họa cần thiết.
+			
+Ngoài ra, hầu hết phần mềm cũng cần chạy trên một hoặc nhiều hệ điều hành. Bạn nên chọn hỗ trợ những hệ điều hành phổ biến vì chúng sẽ quyết định quy mô khách hàng của bạn. Nhưng hãy cẩn thận vì mỗi hệ điều hành hỗ trợ thêm sẽ kéo dài thời gian phát triển.
+
+Bạn có thể chuyển đổi (port) phần mềm sang hệ điều hành khác sau khi phát hành nếu muốn.
+
+Chuyển sang trang tiếp theo khi bạn đã sẵn sàng."
+    SHARED23                "Tam giác thị trường con cho phép bạn quyết định trọng số giữa tiếp thị và thiết kế để nhắm tới một phân khúc người dùng cụ thể.
+
+Bạn có thể chọn thị trường muốn nhắm tới trước rồi chọn các tính năng đáp ứng thị trường đó, hoặc chọn tính năng bạn muốn trước rồi cân bằng tam giác cho phù hợp.
+
+3 thanh ở phía dưới sẽ cho thấy các tính năng bạn chọn thỏa mãn mỗi thị trường tốt tới đâu và mức yêu cầu dựa trên cách bạn cân bằng tam giác.
+
+Chỉ còn 1 trang nữa thôi!"
+    SHARED24                "Nếu lo lắng về việc trả lương cho lập trình viên, phải đặt in bao nhiêu bản vật lý hay đầu tư bao nhiêu cho chiến dịch tiếp thị, bạn có thể ký hợp đồng với một nhà phát hành và họ sẽ lo những việc đó, đổi lại bạn phải trả tiền bản quyền trích từ lợi nhuận sản phẩm."
+    SHARED25                "Trước khi hoàn tất, hãy kiểm tra kỹ thông tin trong khung này. Nó tóm tắt mọi thứ bạn cần để phát triển sản phẩm này.
+			
+Hãy đặc biệt chú ý đến phần trăm {H:Expected interest}, vì thêm tính năng sau khi con số này đạt 100% sẽ chỉ làm tăng thời gian phát triển chứ không tăng doanh số.
+
+Đưa nhiều hơn số nhân viên gợi ý vào các nhóm phát triển sẽ dẫn đến hiệu suất giảm dần: bạn vẫn phải trả nhiều lương hơn nhưng tốc độ tăng thêm ngày càng ít."
+    SHARED26                "Sau khi trải qua các giai đoạn phát triển và sẵn sàng phát hành sản phẩm, nhớ kiểm tra xem có sản phẩm nổi tiếng nào vừa ra mắt cùng danh mục với bạn không.
+
+Bạn cũng có thể xem {H:Event calendar} để tránh lịch ra mắt sắp tới của đối thủ và đảm bảo sản phẩm không bị một công ty lớn làm lu mờ.
+
+Chọn đúng thời điểm là yếu tố sống còn khi bạn mới khởi nghiệp!"
+    SHARED27                "Để vận chuyển thùng hàng trong tòa nhà, bạn cần {H:conveyor belts}.
+
+{H:Conveyor belts} cho phép bạn dẫn thùng hàng xuyên qua tường lên pallet hoặc đi thẳng ra ngoài để người giao hàng đến lấy bằng cách đặt {H:Garage ports}.
+
+Bạn có thể dẫn thùng hàng từ nhiều nơi khác nhau về cùng một điểm đích bằng cách đặt các băng chuyền vuông góc với nhau. Hoặc bạn có thể tách thùng hàng đi nhiều hướng bằng cách đặt {H:Conveyor Splitters}. Hãy đảm bảo để khoảng trống trên băng chuyền cho thùng hàng đi qua, vì máy móc sẽ không đẩy thùng ra được nếu băng chuyền phía trước bị tắc."
+    SHARED28                "{H:Pallets} có thể dùng làm kho chứa để tránh ứ đọng thùng hàng hoặc làm điểm lấy hàng cho {H:couriers}.
+
+Đặt {H:pallets} sát cạnh {H:conveyor belts} để hạ thùng hàng xuống khi băng chuyền bị tắc, và chúng sẽ tự quay lại băng chuyền khi đường thông thoáng.
+		
+Thoát {H:build mode} khi bạn đã sẵn sàng."
+    SHARED29                "Trong cửa sổ nhân sự phụ trợ, bạn có thể thuê {H:couriers} đến mỗi ngày một lần để lấy hàng hoặc gọi người giao hàng tới lấy càng nhiều thùng càng tốt ngay lập tức. Gọi khẩn cấp đắt hơn rất nhiều và chỉ nên dùng trong trường hợp khẩn cấp.
+		
+Khi đã sẵn sàng, hãy mở {H:distribution window} để xem cách vận hành cửa hàng phân phối kỹ thuật số của riêng bạn."
+    SHARED30                "Bạn cũng sẽ cần chọn một nhà thiết kế trưởng để lên ý tưởng cho dự án. Trò chơi đã tự chọn sẵn nhân viên phù hợp nhất dựa trên các nhóm thiết kế được phân công."
+    ACCOUNTINGANDTAXES1     "Bắt đầu bằng cách mở {H:Tax menu}."
+    ACCOUNTINGANDTAXES2     "Bạn phải đóng thuế hàng năm khi có lợi nhuận, và mỗi năm bạn có tùy chọn nộp {H:tax report} trước tháng 4 hoặc đóng phí phạt. Mọi tài sản hoặc hoạt động phi pháp diễn ra trong năm tính thuế đó sẽ bị phát hiện nếu bạn không tự nộp báo cáo thuế.
+
+Lưu ý rằng với các tài sản có thể mua bán như máy tính hay {H:IP}, thuế sẽ tính dựa trên {H:depreciation} (khấu hao) giá trị của chúng chứ không phải giá trị thực tế khi bạn mua hoặc bán.
+
+Mở {H:Accounting window} để tiếp tục hướng dẫn."
+    ACCOUNTINGANDTAXES3     "Trong cửa sổ kế toán, bạn có thể chọn nhóm nào sẽ nộp báo cáo thuế và {H:optimize} thuế của bạn mỗi năm.
+
+Các kế toán viên tối ưu thuế bằng cách tìm sai sót và các cách giảm thuế hợp lệ. Nếu bạn không kiếm được lợi nhuận trong năm tính thuế đó, nỗ lực này sẽ không giúp tiết kiệm đồng nào.
+
+Nhấn {H:Continue} để đọc về tài khoản nước ngoài."
+    ACCOUNTINGANDTAXES4     "Bạn có thể mua {H:precious metals} để giảm thuế và thậm chí kiếm lời khi bán lúc giá tăng. Chỉ cần đảm bảo không đặt kho kim loại quý ở nơi người ngoài nhân viên của bạn có thể nhìn thấy.
+
+Tiền kiếm được từ việc bán kim loại quý sẽ chảy vào {H:offshore account}, khoản tiền này không thể dùng cho các hoạt động hàng ngày."
+    ACCOUNTINGANDTAXES5     "Tài khoản nước ngoài có thể dùng cho các hành động liệt kê ở cuối cửa sổ hoặc chuyển ngược về tài khoản chính của công ty. Các hành động cũng hiển thị chi phí trừ vào tài khoản nước ngoài và lượng {H:heat} (độ bị chú ý) mà hành động đó gây ra.
+
+Hãy theo dõi sát sao {H:heat level}. Khi đạt 100%, bạn sẽ bị thanh tra và mọi hoạt động phi pháp sẽ bị phanh phui, tài sản bị tịch thu."
+    ADDONS1                 "Bạn có thể phát triển bản bổ sung mới bất cứ lúc nào bằng cách mở cửa sổ {H:Your releases} và chọn một sản phẩm hỗ trợ bản bổ sung, hoặc mở cửa sổ chi tiết sản phẩm rồi nhấn vào một trong các thẻ bản bổ sung của nó.
+
+Hãy thử bắt đầu phát triển một bản bổ sung ngay bây giờ để tiếp tục hướng dẫn."
+    ADDONS2                 "Một {H:Add-on} là sản phẩm bạn có thể phát triển để bán như phần mở rộng cho một sản phẩm hiện có.
+
+Nhấn {H:Continue} để xem các tính năng có thể chọn cho một bản bổ sung."
+    ADDONS3                 "Tính năng của bản bổ sung hoạt động tương tự sản phẩm thường, nhưng một số tính năng còn có tùy chọn tăng tiềm năng.
+
+Các tính năng có thể thêm sẽ phụ thuộc vào danh mục và tính năng của sản phẩm gốc. Nên chọn tính năng sao cho hấp dẫn cùng thị trường mục tiêu với sản phẩm gốc.
+
+Bạn có thể tìm bản bổ sung cho các sản phẩm khác bằng cách tìm trong cửa sổ sản phẩm những mục có số dư khác 0 ở cột {H:Add-on profit}.
+
+Hãy thử tìm một sản phẩm như vậy ngay bây giờ."
+    ADDONS4                 "Bây giờ hãy nhấn vào thẻ bản bổ sung tương ứng và mở chi tiết của một bản bổ sung để xem thông tin."
+    ADDONS5                 "Phát triển bản bổ sung là cách tốt để kiếm thêm thu nhập từ các sản phẩm ăn khách hoặc kéo khách hàng cũ quay lại với các sản phẩm thu phí thuê bao.
+
+Bản bổ sung dành cho phần cứng là thiết bị ngoại vi; một số có thể bắt buộc để phát triển sản phẩm chính và một số thậm chí bán được nhiều lần cho cùng một khách hàng, như tay cầm cho máy chơi game."
+    ADVANCEDDESIGNDOCUMENT3 "Trang đầu tiên của tài liệu thiết kế nâng cao tương tự bản đơn giản nhưng có thêm khung {H:Framework}.
+
+Bạn có thể sử dụng hoặc tạo mới một framework khi phát triển phần mềm. Framework giúp tăng tốc phát triển nhưng khóa cấp công nghệ tối đa cho các tính năng của bạn.
+
+Dùng framework của công ty khác sẽ yêu cầu bạn trả phí bản quyền trích từ lợi nhuận.
+
+Nếu bạn quyết định tạo framework mới, thời gian phát triển sẽ kéo dài thêm chút ít, nhưng framework mới có thể cấp phép cho các công ty khác để kiếm thêm thu nhập phụ."
+    ADVANCEDDESIGNDOCUMENT4 "Tài liệu thiết kế nâng cao có nhiều trang. Hãy chuyển sang trang 2 để tiếp tục."
+    ADVANCEDDESIGNDOCUMENT7 "Đây là trang tổng kết. Tại đây bạn có thể xem lại toàn bộ chi tiết dự án, quyết định nhóm thiết kế và phát triển sẽ tham gia, và xem có cần {H:Publisher} hay không. Nhà phát hành sẽ hỗ trợ tài trợ dự án, lo tiếp thị và phân phối vật lý để đổi lấy một phần lợi nhuận.
+
+Nhấn nút phát triển khi bạn đã sẵn sàng bắt đầu."
+    ALPHAWORK1              "Bạn cần đạt tới giai đoạn triển khai phát triển trước khi hướng dẫn có thể tiếp tục"
+    ALPHAWORK2              "Dự án của bạn đã được chuyển sang giai đoạn triển khai.
+
+Giai đoạn triển khai gồm hai bước:
+	•{H:Alpha}: nơi lập trình viên và họa sĩ xây dựng sản phẩm theo đúng đặc tả và yêu cầu thiết kế.
+	•{H:Beta}: nơi các lỗi được lập trình viên phát hiện và hy vọng sẽ sửa xong trước khi phát hành chính thức."
+    ALPHAWORK3              "Bạn sẽ thấy thanh tiến trình tăng dần khi nhân viên làm việc và có thể rê chuột lên mục công việc để xem chi tiết tiến độ của từng mảng triển khai.
+		
+Tuy nhiên, tiến độ không nói lên chất lượng thực sự của dự án. Để biết nhân viên đang làm tốt đến đâu, bạn cần thực hiện đánh giá đồng nghiệp. Hãy bắt đầu bằng cách nhấn nút đánh giá."
+    ALPHAWORK7              "Hãy nhớ gửi thông cáo báo chí trong giai đoạn triển khai (giống như lúc bạn làm ở giai đoạn thiết kế), trừ khi bạn đã ký với nhà phát hành.
+
+Trong giai đoạn triển khai, bạn cũng có thể gửi bản thử nghiệm báo chí để giới truyền thông dùng thử phần mềm. Bản thử nghiệm báo chí không tốn công làm thêm, nhưng hãy đảm bảo bạn có điểm đánh giá đồng nghiệp tốt và một lượng người theo dõi nhất định trước khi gửi.
+
+Hướng dẫn sẽ tiếp tục khi bạn gửi một bản thử nghiệm báo chí. Cứ từ từ không cần vội."
+    ALPHAWORK8              "Nhấn nút Promote (Chuyển giai đoạn) để sang bước beta khi bạn đã sẵn sàng."
+    ALPHAWORK9              "Giai đoạn beta về lý thuyết là vô tận, nhưng bạn sẽ phải phát hành dự án vào một lúc nào đó, nhất là khi đã công bố ngày phát hành.
+
+Tốt nhất nên sửa càng nhiều lỗi càng tốt vì sản phẩm nhiều lỗi sẽ bị hoàn tiền, nhưng đừng cố sửa sạch 100% mọi lỗi có thể tồn tại. Khi sản phẩm đã phát hành, bạn vẫn sửa thêm lỗi được khi khách hàng liên hệ đội ngũ hỗ trợ.
+
+Cần lưu ý rằng số lượng lỗi một nhân viên sửa được phụ thuộc vào lập trình viên giỏi nhất trong nhóm của họ. Vì vậy nhân viên có thể không sửa được hết mọi lỗi, và một nhóm có thể dừng sửa lỗi trong khi nhóm khác vẫn tiếp tục."
+    ALPHAWORK10             "Nhấn nút phát hành khi bạn đã sẵn sàng.
+		
+Khi phát hành sản phẩm, bạn sẽ cần mua hoặc tự in bản vật lý để bán. Sau này phân phối phần mềm trực tuyến sẽ trở nên phổ biến hơn, nhưng trước và trong thập niên 90 thì có sẵn bản vật lý là cực kỳ quan trọng.
+		
+Bạn có thể tự in bản vật lý hoặc đặt in để phân phối ngay với giá cao hơn. Trò chơi sẽ nhắc bạn việc này khi bạn phát hành sản phẩm."
+    BENEFITS1               "Bắt đầu bằng cách mở cửa sổ phúc lợi"
+    BENEFITS2               "Phúc lợi nhân viên giúp tăng thụ động sự hài lòng của toàn bộ nhân viên, điều này rất hữu ích nếu bạn muốn giữ lương ở mức thấp hơn hoặc đảm bảo họ không nghỉ việc khi chán nản.
+
+Một số phúc lợi có tác động tài chính lớn và tức thì, trong khi một số khác giúp tăng mạnh sự hài lòng mà không gây hậu quả ngay lập tức.
+
+Bạn có thể thoải mái kéo các thanh trượt để xem tác động vì thay đổi chỉ có hiệu lực sau khi bạn nhấn Áp dụng.
+
+Nhấn tiếp tục để chuyển sang bước hướng dẫn tiếp theo."
+    BENEFITS3               "Nếu bạn đánh dấu ô kiểm cạnh một phúc lợi rồi nhấn Áp dụng, mọi nhân viên đang dùng phúc lợi tùy chỉnh sẽ bị đặt lại về mức mặc định của công ty.
+		
+Bạn có thể thay đổi phúc lợi riêng cho từng nhân viên trong cửa sổ tổng quan nhân viên. Hãy thử mở cửa sổ đó ngay, chọn một hoặc nhiều nhân viên rồi nhấn \"Change benefits\"."
+    BENEFITS4               "Để ghi đè phúc lợi công ty cho từng nhân viên riêng lẻ, bạn cần đánh dấu ô kiểm nằm cạnh phúc lợi đó."
+    BUILDMODE1              "Bắt đầu bằng cách vào {H:Build mode} bằng cách nhấn nút Xây dựng."
+    BUILDMODE2              "Trò chơi luôn tạm dừng trong chế độ xây dựng.
+
+Hãy bắt đầu bằng việc xây một căn phòng. Bạn có hai lựa chọn để xây phòng.
+
+Nhấn nút {H:Rectangle rooms} trong bảng xây dựng để xây phòng chữ nhật đơn giản hoặc nhấn nút {H:Free angle rooms} để xây phòng theo mọi hình dạng mong muốn, từng bức tường một.
+
+Bạn cũng có thể dùng {H:Free angle rooms} để chia một phòng thành hai bằng cách đơn giản vẽ một bức tường cắt ngang phòng hiện có."
+    BUILDMODE3              "Bây giờ hãy nhấp chuột vào một vị trí bên trong mảnh đất bạn sở hữu (có lưới ô vuông), rồi nhấp sang vị trí khác để hoàn thành căn phòng mới. Hãy để ý chi phí khi di chuyển chuột."
+    BUILDMODE4              "Bạn có thể nhận thấy mình bị giới hạn theo lưới khi xây phòng. Bạn có thể thay đổi lưới và góc xây dựng nếu muốn bằng cách di chuyển công cụ định hướng lưới tới một bức tường hoặc món nội thất. Cách này rất tiện khi bạn muốn kê bàn dọc theo tường chéo.
+
+Nếu không thích căn phòng vừa xây, bạn có thể nhấn nút hoàn tác hoặc {KeyBind:Undo} để hủy thay đổi.
+
+Nhấn Tiếp tục khi bạn đã sẵn sàng."
+    BUILDMODE5              "Bạn có thể di chuyển lên xuống giữa các tầng bằng {KeyBind:FloorUp} và {KeyBind:FloorDown}.
+
+Bây giờ hãy thêm cửa sổ và cửa ra vào. Bạn có thể chọn danh mục hoặc tìm kiếm {H:window} hay {H:door} trong bảng xây dựng."
+    BUILDMODE6              "Hãy để ý căn phòng sáng lên ra sao khi bạn lắp cửa sổ, nhớ đặt đủ cửa sổ để nhân viên nhìn rõ.
+
+Bạn có thể kiểm tra ánh sáng, môi trường, nhiệt độ và độ ồn bằng cách nhấn chọn căn phòng."
+    BUILDMODE14             "Bạn cũng có thể đổi màu cho phòng và nội thất.
+
+Hãy thử đổi màu phòng bằng cách nhấn {KeyBind:ContextMenu} lên phòng rồi nhấn nút {H:Room colors} có hình cây cọ."
+    BUILDMODE15             "Bạn có thể đổi màu nhiều thứ cùng lúc và cửa sổ chọn màu sẽ gợi ý các màu đang được sử dụng.
+
+Nếu thích phong cách bạn vừa phối cho phòng, bạn có thể lưu lại bằng cách nhấn {H:Save style} trong menu ngữ cảnh của phòng, và {H:Set as default style} cho nội thất.
+
+Nhấn Áp dụng khi bạn đã sẵn sàng hoặc đóng cửa sổ nếu muốn hủy thay đổi."
+    BUILDMODE16             "Bạn có thể gộp phòng bằng công cụ {H:Destroy wall}, hoặc chọn các phòng muốn gộp rồi nhấn tùy chọn {H:Merge rooms} trong menu ngữ cảnh.
+			
+Bạn cũng có thể tạo các đoạn tường cong bằng công cụ {H:Curve tool}, nhấp vào bức tường không có đồ đạc rồi kéo chuột ra ngoài.
+
+Nhấn Tiếp tục khi bạn đã sẵn sàng đi tiếp."
+    BUILDMODE17             "Khi không còn đủ không gian xây dựng, bạn có thể mua thêm các lô đất mới bằng cách chuyển sang chế độ lô đất.
+
+Khi đã sẵn sàng tiếp tục, hãy thoát chế độ xây dựng."
+    BUILDMODE18             "Khi đã sẵn sàng, hãy mở cửa sổ nhân viên để bắt đầu quản lý nhân viên của bạn."
+    CONTRACTS1              "Bắt đầu bằng cách mở cửa sổ hợp đồng."
+    CONTRACTS2              "Đây là danh sách các hợp đồng hiện có. Các hợp đồng mới sẽ được thêm vào khi các hợp đồng cũ hoàn tất.
+
+Hợp đồng có khoản tạm ứng bạn nhận ngay khi nhận việc, và khoản thanh toán lớn hơn khi hoàn thành. Bạn hoàn thành hợp đồng bằng cách bàn giao sản phẩm đạt đủ tiến độ và chất lượng yêu cầu.
+
+Hãy thử chọn một hợp đồng trong danh sách ngay bây giờ."
+    CONTRACTS3              "Khoản thanh toán cuối cùng sẽ bị trừ tiền nếu không hoàn thành hợp đồng, giao trễ hạn hoặc còn lỗi chưa sửa.
+
+Việc không đáp ứng kỳ vọng chất lượng của khách hàng sẽ ảnh hưởng đến uy tín doanh nghiệp chứ không trừ tiền công.
+
+Hãy xem qua các hợp đồng và nhận một hợp đồng phù hợp với bạn."
+    CONTRACTS5              "Cho tới khi có nhân viên thực sự bắt tay vào làm hợp đồng, hạn chót sẽ chưa bắt đầu đếm ngược.
+
+Hướng dẫn sẽ tiếp tục khi bạn chuyển sang giai đoạn phát triển tiếp theo."
+    CONTRACTS6              "Khi thanh tiến trình chạm tới vạch xanh dương nghĩa là bạn đã đạt yêu cầu tiến độ của hợp đồng. Tuy nhiên, bạn vẫn cần đạt yêu cầu chất lượng nếu muốn tăng uy tín doanh nghiệp và nhận được những hợp đồng tốt hơn.
+
+Hãy chắc chắn thực hiện đánh giá từ khách hàng trước khi chuyển sang bước sửa lỗi để đảm bảo đáp ứng đủ chất lượng.
+
+Hướng dẫn sẽ tiếp tục khi bạn bắt đầu đánh giá."
+    CONTRACTS10             "Khi đã sẵn sàng, hãy chuyển sang bước sửa lỗi.
+
+Không thể biết chính xác một phần mềm có bao nhiêu lỗi, nên hãy cố gắng sửa càng nhiều càng tốt trước khi hết giờ.
+
+Hoàn thành hợp đồng để kết thúc hướng dẫn."
+    CUSTOMMAP1              "Hướng dẫn này giả định bạn đã thử chế độ xây dựng và sẽ tập trung vào những điểm khác biệt của trình chỉnh sửa bản đồ.
+		
+Nhấn Tiếp tục nếu bạn đã sẵn sàng."
+    CUSTOMMAP2              "Trình chỉnh sửa bản đồ cho phép bạn tạo một tòa nhà để thuê khi chuyển địa điểm hoặc lập công ty mới. Trình chỉnh sửa bản đồ không thể sửa các tòa nhà {H:for sale} thông thường.
+
+Trong trình chỉnh sửa bản đồ, bạn có tiền vô hạn và có thể đặt các vật thể môi trường. Hãy thử mở thẻ môi trường ngay bây giờ."
+    CUSTOMMAP3              "Bạn có thể rê chuột lên các loại vật thể môi trường khác nhau để xem chi tiết.
+
+Một khía cạnh quan trọng khác của tòa nhà cho thuê là bạn có thể cung cấp tiện nghi cho người thuê và bắt buộc phải lắp đặt sưởi cùng làm mát.
+Hãy đảm bảo đặt đủ sưởi và làm mát cho toàn bộ tòa nhà. Người thuê sẽ không thể tương tác với bất kỳ nội thất nào bạn đặt trong trình chỉnh sửa bản đồ.
+
+Hãy thử xây một căn phòng ngay bây giờ."
+    CUSTOMMAP4              "Khi chọn phòng và mở menu ngữ cảnh, bạn sẽ thấy một vài tùy chọn mới như gộp nhóm phòng, đánh dấu phòng cho thuê và đánh dấu phòng thuộc sở hữu người chơi.
+
+Khi bạn gộp các phòng lại với nhau, chúng chỉ có thể được cho thuê như một khối duy nhất. Nhân bản phòng sẽ giữ nguyên kiểu gộp nhóm, nên bạn có thể thiết kế một bố cục rồi nhân bản nhanh chóng.
+
+Có một lớp phủ dữ liệu giúp bạn xem các phòng đã được đánh dấu ra sao. Hãy bật nó ngay bây giờ để kết thúc hướng dẫn."
+    CUSTOMIZATION1          "Chào mừng đến với màn hình tùy chỉnh. Nhấn {H:Continue} để tiếp tục hướng dẫn hoặc {H:Cancel} để thoát."
+    CUSTOMIZATION2          "Bắt đầu bằng việc chọn tên và logo cho công ty của bạn."
+    CUSTOMIZATION3          "Sau đó chọn tên cho nhà sáng lập của bạn trong game."
+    CUSTOMIZATION4          "Và chọn dáng người.
+
+Bạn có thể nhấn chuyển đổi dáng người nhiều lần để tạo ngẫu nhiên ngoại hình nhà sáng lập."
+    CUSTOMIZATION5          "Bạn có thể dùng các nút này để chọn phần ngoại hình muốn thay đổi cho nhà sáng lập.
+	
+Bạn có thể chỉnh hình dáng khuôn mặt và lông mày bằng nút đầu tiên, các nút còn lại dùng để đổi trang phục, phụ kiện và màu sắc."
+    CUSTOMIZATION6          "Tại đây bạn có thể chọn nét tính cách cho nhà sáng lập.
+
+Bạn có thể chọn hai nét tính cách, chúng sẽ ảnh hưởng đến các đặc điểm liệt kê bên dưới và mối quan hệ trong văn phòng."
+    NewCustomTraitTut       "Bạn có thể chọn các đặc điểm cho nhà sáng lập ở dưới đây. Một số đặc điểm có thể bị khóa tùy theo nét tính cách bạn đã chọn.
+
+Bạn có thể nhấp vào các đặc điểm chưa bị khóa để bật hoặc tắt."
+    CUSTOMIZATION7          "Tại đây bạn có thể phân bổ điểm kỹ năng cho nhà sáng lập, ảnh hưởng đến hiệu suất làm việc của nhân vật.
+
+Các kỹ năng được cân bằng và tổng điểm tối đa ban đầu phụ thuộc vào độ khó bạn chọn."
+    CUSTOMIZATIONCREATIVITY "Phía trên các kỹ năng là chỉ số sáng tạo của nhà sáng lập, ảnh hưởng đến chất lượng ý tưởng khi thiết kế sản phẩm.
+
+Tăng sáng tạo sẽ làm giảm mức kỹ năng tối đa và phát sinh thêm yêu sách.
+
+Chỉ số này không quá quan trọng lúc đầu và có lẽ nên giữ nguyên ở lần chơi đầu tiên của bạn."
+    CUSTOMIZATION8          "Bạn có thể thay đổi điểm chuyên môn bằng cách nhấp vào các ngôi sao sáng ở dưới đây.
+			
+Cấp chuyên môn quyết định nhân viên có thể thực hiện những công việc nào. Nhớ kiểm tra các vai trò khác bằng menu thả xuống.
+
+Nhấn nút {H:Random} sẽ tự động phân bổ ngẫu nhiên số điểm chuyên môn còn lại.
+
+Bạn vẫn có thể đào tạo và bồi dưỡng thêm cho nhà sáng lập trong quá trình chơi."
+    CUSTOMIZATIONADVANCED   "Bạn cũng có thể bỏ qua việc chọn sáng tạo và chuyên môn bằng cách tắt chế độ nâng cao để trò chơi tự chọn giúp."
+    NewCustomTraitTut2      "Bạn có thể thêm tối đa 4 nhà sáng lập, nhưng chỉ 1 người đại diện cho bạn và những người còn lại sẽ yêu cầu chia cổ phần công ty.
+
+Bạn sẽ phải trả cổ tức từ lợi nhuận cho các cổ đông khác, nên mỗi nhà sáng lập thêm vào sẽ làm giảm biên lợi nhuận của bạn."
+    CUSTOMIZATION9          "Bạn đã tùy chỉnh xong nhà sáng lập. Hãy bắt đầu chọn luật chơi nào!"
+    CUSTOMIZATION10         "Bạn có thể bật bất kỳ mod nào tại đây, chúng sẽ gắn chặt với ván chơi mãi mãi.
+
+Bạn sẽ không thể bật hay tắt mod sau khi đã bắt đầu game vì chúng thay đổi sâu cách trò chơi vận hành, nhưng bạn vẫn chia sẻ tệp lưu cho người khác được mà không cần họ cài lại mod."
+    CUSTOMIZATION11         "Chọn số tiền khởi nghiệp mong muốn. Mặc định bạn bắt đầu với {StartingFunds}, bất kỳ khoản thêm nào sẽ được tính là tiền vay.
+
+Lưu ý bạn cần ít nhất {StartingPlot} nếu muốn mua một mảnh đất trống thay vì thuê phòng trong tòa nhà."
+    CUSTOMIZATION12         "Bạn có thể chọn năm bắt đầu tại đây.
+		
+Bắt đầu muộn hơn sẽ cho bạn tận hưởng công nghệ hiện đại và phân phối kỹ thuật số ngay lập tức, nhưng đối thủ cũng đã lớn mạnh hơn."
+    CUSTOMIZATION13         "Có thể thay đổi độ khó bất cứ lúc nào trong game thông qua menu tùy chọn.
+
+Bạn có thể nhấn vào dấu chấm hỏi để xem độ khó hiện tại ảnh hưởng đến những gì hoặc nhấn {H:Custom} để tự đặt luật riêng."
+    CUSTOMIZATION14         "Bạn có thể chọn số ngày trong một tháng.
+
+Mặc định 1 tháng kéo dài 1 ngày. Trò chơi được cân bằng theo nhịp độ này nên đây là thiết lập được khuyến nghị.
+
+Nếu thấy game trôi quá nhanh hoặc muốn có thêm vài ngày kiếm tiền giữa các kỳ thanh toán hóa đơn, bạn có thể tăng tùy chọn này. Hãy lưu ý mọi thứ sẽ diễn ra chậm hơn tương ứng và bạn không thể đổi lại sau này."
+    CUSTOMIZATION15         "Nhấn nút Chọn bản đồ để chọn môi trường khởi đầu"
+    CUSTOMIZATION16         "Tại đây bạn thấy danh sách các tòa nhà có thể mua đứt hoặc thuê phòng. Bên cạnh mỗi ảnh sẽ ghi rõ tòa nhà đó đang \"Cho thuê\" hay \"Đang bán\".
+
+Lưu ý rằng \"Diện tích tòa nhà\" của các tòa nhà cho thuê là giới hạn diện tích tối đa bạn có thể thuê khi mở rộng công ty."
+    CUSTOMIZATION17         "Bạn có thể dùng các nút này để chọn thuê phòng hay mua hẳn một lô đất trống.
+
+Xây dựng rất tốn kém, nên khuyến nghị bạn bắt đầu bằng việc thuê, nhưng hãy lưu ý thuê lâu dài sẽ tốn kém hơn nhiều.
+
+Bạn có thể di dời công ty bất cứ lúc nào trong khi chơi."
+    CUSTOMLOGOS1            "Bắt đầu bằng cách mở trình chỉnh sửa logo."
+    CUSTOMLOGOS2            "Xóa sạch mọi thứ trong trình chỉnh sửa để chúng ta bắt đầu từ đầu."
+    CUSTOMLOGOS3            "Để tạo logo, bạn cần thêm các {H:shapes} và tô {H:colors} cho chúng.
+
+Bạn có thể dùng các nút xanh dương ở phía trên cửa sổ để tạo, chỉnh sửa và kết hợp hình khối. Hãy thử tạo một hình bằng cách nhấn nút đầu tiên và đặt hình vào khung chính."
+    CUSTOMLOGOS4            "Bây giờ hãy thử chỉnh sửa hình bằng cách thêm hiệu ứng. Tạo một nút hiệu ứng và nối chúng lại bằng cách kéo một đường từ đầu ra của nút hình khối sang đầu vào của nút hiệu ứng.
+
+Khi đã nối xong, bạn có thể nhấp vào hiệu ứng để chọn và chỉnh thông số ở bảng bên phải."
+    CUSTOMLOGOS5            "Để tô màu cho hình, bạn cần nối đầu ra vào một nút màu. {H:Note that shape nodes are blue and color nodes are red}.
+
+Hãy bắt đầu bằng việc tạo một nút màu và nối nút hiệu ứng sang nút màu. {H:Note that blue outputs only go to blue and red only goes to red}.
+
+Để hoàn tất logo, bạn cần nối một nút màu vào đầu ra cuối cùng."
+    CUSTOMLOGOS6            "Nếu muốn lưu logo để dùng sau hoặc chia sẻ cho người khác, hãy nhấn nút {H:Generate code} rồi sao chép đoạn mã."
+    DESIGNDOCUMENT11        "Bạn có thể sử dụng hoặc tạo mới một framework khi phát triển phần mềm. Framework giúp tăng tốc phát triển nhưng khóa cấp công nghệ tối đa cho các tính năng của bạn.
+
+Dùng framework của công ty khác sẽ yêu cầu bạn trả phí bản quyền trích từ lợi nhuận.
+
+Nếu bạn quyết định tạo framework mới, thời gian phát triển sẽ kéo dài thêm chút ít, nhưng framework mới có thể cấp phép cho các công ty khác để kiếm thêm thu nhập phụ."
+    DESIGNDOCUMENT12        "Hãy kiểm tra trang {H:Dependencies}."
+    DESIGNDOCUMENT18        "Nhấn nút phát triển khi bạn đã sẵn sàng bắt đầu."
+    DESIGNWORK1             "Bạn cần bắt đầu một dự án mới trước khi hướng dẫn có thể tiếp tục"
+    DESIGNWORK3             "Trong lúc soạn tài liệu thiết kế, bạn nên bắt đầu cho thế giới biết về dự án mới. Hãy công bố ngày phát hành bằng cách nhấn nút Tiếp thị.
+
+Bạn sẽ phải ước chừng khi chọn ngày phát hành, nhưng điều này giúp tăng hiệu quả cho mọi hoạt động tiếp thị về sau. Chỉ cần nhớ phát hành đúng hẹn!"
+    DESIGNWORK4             "Trừ khi bạn có nhà phát hành, bạn nên ra thông cáo báo chí để giới thiệu sản phẩm với thế giới trước khi bước sang giai đoạn alpha.
+
+Khi tiếp thị sản phẩm trước khi ra mắt, bạn sẽ tích lũy người theo dõi. Những người theo dõi chắc chắn sẽ mua sản phẩm khi phát hành, tuy nhiên không phải ai cũng mua ngay hoặc họ có thể hoàn tiền nếu sản phẩm quá nhiều lỗi.
+
+Nhân viên sẽ phải tốn công làm thông cáo báo chí, nên nếu thấy mất nhiều thời gian, bạn có thể tạm dừng công việc thiết kế bằng nút phát.
+
+Hãy bắt đầu bằng cách mở lại cửa sổ tiếp thị."
+    DESIGNWORK5             "Đảm bảo đọc kỹ nội dung trong cửa sổ tiếp thị vì nó giải thích cách xử lý từng hoạt động tiếp thị có sẵn."
+    DESIGNWORK6             "Nhấn nút Phát triển để bắt đầu khi bạn đã sẵn sàng.
+
+Nhấp chuột phải vào thanh tiêu đề của mục công việc để chuyển đổi giữa chế độ xem thường và thu gọn.
+
+Nhấp chuột trái vào thanh tiêu đề và kéo để sắp xếp lại các mục công việc."
+    DIGITALDISTRIBUTION1    "Mở cửa sổ phân phối để bắt đầu hướng dẫn."
+    DIGITALDISTRIBUTION4    "Đây là danh sách các cửa hàng trực tuyến phân phối phần mềm để đổi lấy phần trăm doanh thu. Mặc định bạn đang bán trên tất cả các cửa hàng.
+
+Bạn có thể nhấp vào dấu kiểm trong danh sách và bỏ chọn {H:Auto-sign new platforms} để tự kiểm soát hoàn toàn. Hãy chú ý con số {H:Consumer reach} vì bán trên quá ít cửa hàng sẽ hạn chế số lượng khách hàng mua bản số.
+
+Nhấn tiếp tục để tìm hiểu cách mở cửa hàng riêng."
+    DIGITALDISTRIBUTION2    "Để bắt đầu bán sản phẩm qua cửa hàng trực tuyến riêng, bạn cần phát triển một nền tảng phân phối bằng cách nhấn vào nút được làm nổi bật. Vận hành nền tảng phân phối đòi hỏi đội ngũ hỗ trợ đông đảo và trang trại máy chủ băng thông lớn. Ngay cả khi cửa hàng không bán được nhiều, lượng người dùng vẫn có thể rất lớn và họ chỉ ở lại nếu bạn duy trì dịch vụ ổn định.
+
+Khi cửa hàng đi vào hoạt động, bạn nên cập nhật thường xuyên để theo kịp cấp công nghệ và giảm lỗi. Nhớ phát triển phiên bản mới cho nền tảng khi các tính năng mới xuất hiện trên cửa hàng của đối thủ.
+
+Lưu ý rằng các cửa hàng trực tuyến chỉ thực sự bùng nổ từ thế kỷ 21, nên lúc đầu bạn có thể không thấy nhiều hoạt động.
+
+Nhấn tiếp tục để tìm hiểu cách bán sản phẩm của các công ty khác."
+    DIGITALDISTRIBUTION3    "Nếu muốn kiếm thêm thu nhập bằng cách phân phối sản phẩm cho các công ty khác, bạn có thể bật tùy chọn này bằng nút gạt được làm nổi bật.
+
+Thị phần kỹ thuật số và uy tín doanh nghiệp của bạn, kết hợp với tỷ lệ hoa hồng bạn thu từ sản phẩm của khách hàng, sẽ quyết định có bao nhiêu công ty chịu ký hợp đồng với cửa hàng của bạn.
+
+Các công ty sẽ tự động đăng ký tham gia dịch vụ mỗi tháng. Tùy bạn muốn chấp nhận toàn bộ thỏa thuận mới hay duyệt từng cái một thông qua nút gạt {H:Auto-accept new deals}.
+
+Nhãn phần trăm trên thanh trượt sẽ chuyển sang màu đỏ khi bạn thay đổi mức hoa hồng, báo hiệu mức hoa hồng hiện tại có nguy cơ khiến khách hàng hủy thỏa thuận hoàn toàn.
+
+Cuối cùng, nhớ rằng bạn sẽ cần thêm băng thông để đáp ứng việc bán tất cả những sản phẩm đó."
+    DIGITALDISTRIBUTION5    "Cửa hàng của bạn có thể có nhiều người dùng, nhưng nếu không có sản phẩm nào để mua thì thị phần vẫn sẽ thấp và không thu hút được đối tác mới. May mắn thay, bạn có thể mời các công ty khác ký {H:exclusivity deals} có thời hạn cho cửa hàng của mình để người dùng có thứ mua.
+
+Bạn có thể làm điều này bằng cách mở bất kỳ danh sách sản phẩm nào như {H:All software}, chọn một sản phẩm <b>phần mềm</b> và nhấn nút {H:Exclusivity deal}. Chi phí sẽ không rẻ đâu, nhất là với sản phẩm mới, nhưng mỗi lượt bán sẽ giúp đẩy thị phần cửa hàng lên cao."
+    EDUCATION1              "Bạn cần một nhân viên đã đủ điều kiện đào tạo trước khi bắt đầu hướng dẫn đào tạo.
+
+Nhân viên sẽ đủ điều kiện đi học khi tích lũy đủ kinh nghiệm từ các công việc khác nhau."
+    EDUCATION2              "Bắt đầu hướng dẫn bằng cách mở {H:Employee window}, chọn những nhân viên muốn đào tạo rồi nhấn nút {H:Educate}, hoặc chọn một hay nhiều nhân viên, nhấn {KeyBind:ContextMenu} ở bất kỳ đâu trên màn hình để mở menu ngữ cảnh rồi chọn {H:Educate employee}.
+			
+Bạn có thể thấy nhân viên nào đã sẵn sàng đi học trong cửa sổ Nhân viên nhờ các biểu tượng màu xanh lá cây ở cột {H:role}."
+    EDUCATION3              "Trong cửa sổ đào tạo, bạn có thể chọn vai trò và chuyên môn muốn đào tạo cho nhân viên. Sau khi học xong, nhân viên sẽ tăng thêm một sao ở chuyên môn đã chọn.
+
+Dựa trên nhân viên và chuyên môn đã chọn, bạn sẽ thấy khóa học tốn bao nhiêu thời gian và tiền bạc."
+    EDUCATION4              "Ở trên cùng bạn sẽ thấy những nhân viên nào trong số đã chọn đủ điều kiện cho khóa học này.
+
+Khi nhấn {H:Start education}, tất cả nhân viên đủ điều kiện sẽ bắt đầu đi học. Nếu còn nhân viên nào chưa được xếp lớp, bạn có thể chọn khóa khác cho họ. Bạn có thể xếp hàng chờ nhiều khóa học liên tiếp cho một nhân viên."
+    EDUCATION5              "Bạn cũng có thể nhấp trực tiếp vào các ngôi sao được làm nổi bật để chọn nhanh khóa học cho nhân viên đang chọn.
+
+Lưu ý rằng nếu bạn nhấp vào ngôi sao cao hơn cấp hiện tại của nhân viên nhiều hơn 1 bậc, họ sẽ được gửi đi học nhiều khóa liên tiếp."
+    EMPLOYEES1              "Bắt đầu bằng cách mở cửa sổ nhân viên."
+    EMPLOYEES2              "Đây là danh sách toàn bộ nhân viên kèm tình trạng chi tiết.
+
+Bạn có thể đánh dấu bất kỳ tùy chọn nào trên thanh trên cùng để xem thêm thông tin chi tiết về nhân viên."
+    EMPLOYEES3              "Khi chọn một nhân viên trong danh sách, nhân vật đó sẽ được chọn trong game và bạn có thể xem chi tiết chuyên môn ở phía dưới cửa sổ.
+
+Hãy thử chọn một nhân viên ngay bây giờ."
+    EMPLOYEES4              "Bạn có thể chọn nhiều nhân viên bằng cách giữ shift hoặc ctrl khi nhấp vào tên họ trong cửa sổ nhân viên.
+
+Bây giờ, nhấn {KeyBind:ContextMenu} ở bất kỳ đâu để mở menu ngữ cảnh cho nhân viên đang chọn. Nhấn nút {H:Switch team} để xem các nhóm có thể chuyển tới."
+    EMPLOYEES5              "Khi xong, nhấn {H:OK} rồi nhấn {KeyBind:ContextMenu} một lần nữa và nhấn nút {H:Change employee role} có hình chiếc cà vạt."
+    EMPLOYEES6              "Nhấp vào tên vai trò trong cửa sổ vai trò sẽ gán nhân viên độc quyền cho vai trò đó ngay lập tức, trong khi đánh dấu các ô kiểm cho phép bạn chọn nhiều vai trò cùng lúc. Hàng ô kiểm thứ hai cạnh mỗi vai trò là tùy chọn {H:Secondary} (vai trò phụ), nhân viên chỉ làm vai trò đó khi không có việc ở các vai trò chính.
+
+Bạn cũng có thể bật tắt ô {H:Any role} để chọn hoặc bỏ chọn tất cả cùng lúc, hoặc nhấn {H:Auto role} để tự động gán nhân viên vào các vai trò họ thành thạo nhất.
+
+Lưu ý không thể chọn {H:Leader} nếu nhân viên chưa được gán vào một nhóm, và trưởng nhóm sẽ không làm việc hết công suất ở các vai trò khác.
+
+Đóng cửa sổ {H:Select role} và nhấn {H:Continue} để tiếp tục hướng dẫn."
+    EMPLOYEES7              "Khi vẫn đang chọn nhân viên, nhấn {KeyBind:ContextMenu} thêm một lần nữa và chọn {H:Employee details}, có biểu tượng một người."
+    EMPLOYEES8              "Tại đây bạn có thể xem chỉ số của nhân viên.
+
+Ở góc trên bên trái là các nét tính cách, và bên phải là tiến độ chuyên môn trong từng vai trò. Khi thanh tiến độ đầy, nhân viên sẽ đủ điều kiện đi học để nhận thêm sao mới. Nhấp vào một vai trò cũng cho phép bạn gán nhân viên cho vai trò đó."
+    EMPLOYEES9              "Ở giữa bên phải cửa sổ là {H:specializations}, thể hiện mức độ đào tạo của nhân viên trong từng lĩnh vực.
+
+Chuyên môn quyết định nhân viên có thể làm những nhiệm vụ nào. Còn {H:base skill} là kinh nghiệm chung ở vai trò đó, ảnh hưởng tới tốc độ và chất lượng công việc trong nhiều tình huống."
+    EMPLOYEES10             "Ở góc trên bên trái cửa sổ là các đặc điểm của nhân viên. Những đặc điểm này bị chi phối bởi tính cách của họ.
+
+Bạn có thể rê chuột lên từng đặc điểm để xem chúng tác động tới nhân viên ra sao."
+    EMPLOYEES11             "Ở góc dưới bên trái là những suy nghĩ gần đây nhất của nhân viên, cho bạn biết họ hài lòng với nơi làm việc tới đâu và hệ quả lên hiệu suất công việc.
+
+Bạn nên kiểm tra thường xuyên để nắm tình hình và xem có thể cải thiện điều gì giúp họ hài lòng hơn."
+    EMPLOYEES12             "Ở góc dưới bên phải, bạn có thể xem những yếu tố đang ảnh hưởng đến hiệu suất làm việc của nhân viên.
+	
+Bạn có thể dùng mục này để tìm nguyên nhân khi nhân viên đột nhiên làm chậm hoặc không làm việc."
+    EMPLOYEESCompat         "Cuối cùng, ở giữa bên trái cửa sổ, bạn có thể kiểm tra độ tương thích của nhân viên này với phần còn lại của nhóm."
+    EMPLOYEES13             "Lúc mới bắt đầu game bạn sẽ cần kiếm một ít tiền mặt nhanh chóng.
+
+Hãy mở cửa sổ Hợp đồng để nhận việc."
+    HIRING1                 "Bắt đầu bằng cách mở cửa sổ tuyển dụng"
+    HIRING2                 "Trước khi thuê ai đó, bạn cần đăng tin tìm kiếm nhân viên. Bắt đầu bằng cách chọn vai trò mà nhân viên mới cần làm tốt."
+    HIRING4                 "Sau đó bạn cần quyết định mức lương mỗi tháng trả cho ứng viên tiềm năng. Hãy đảm bảo bạn có đủ tiền trả lương nếu không sẽ phá sản rất nhanh đấy.
+
+Chất lượng ứng viên phụ thuộc vào mức lương bạn đặt, phúc lợi công ty và một số yếu tố khác. Nhân viên kỹ năng cực cao chỉ có cơ hội xuất hiện ở khung lương cao nhất.
+
+Lưu ý rằng nhân viên có sẵn kỹ năng cao sẽ đòi lương cao hơn nhân viên kỹ năng thấp rồi tự đào tạo lên. Bạn có thể tận dụng điều này để tiết kiệm chi phí bằng cách tuyển người trẻ và đào tạo dần."
+    HIRING3                 "Bạn có thể lọc kỹ hơn danh sách ứng viên bằng cách bật các bộ lọc.
+
+Lưu ý mỗi bộ lọc đang bật sẽ tăng chi phí và làm giảm số lượng ứng viên nhận được.
+
+Nguồn ứng viên là có hạn và chịu ảnh hưởng bởi độ hấp dẫn của công ty. Nguồn ứng viên sẽ làm mới mỗi tháng và có thể tăng đột biến khi các công ty khác đóng cửa."
+    HIRING5                 "Bạn có thể lưu bộ lọc nếu muốn dùng lại sau.
+			
+Ngoài ra, bạn cũng có thể tìm bất kỳ nhà thiết kế trưởng nào đang thất nghiệp hiện tại.
+
+Nhấn {H:Begin looking} để bắt đầu xem xét ứng viên."
+    HIRING7                 "Đây là danh sách các nhân viên đã ứng tuyển vào vị trí đang mở. Bạn có thể chọn ứng viên để xem kỹ hơn và nhấn nút {H:Hire} để thuê họ.
+
+Nhân viên rất tốn kém và bạn có lẽ nên đợi thêm trước khi thuê bất kỳ ai nếu mới bắt đầu chơi.
+
+Hãy thử chọn một nhân viên trong danh sách."
+    HIRING8                 "Bạn có thể duyệt nhanh qua các hồ sơ bằng phím mũi tên trên bàn phím và nhấn Enter để thuê.
+
+Khi xong, chỉ cần đóng cửa sổ lại."
+    HR1                     "Để quản lý cài đặt nhân sự (HR), hãy mở cửa sổ nhóm"
+    HR2                     "Khi cửa sổ nhóm đã mở, chọn một nhóm trong danh sách và nhấn nút {H:HR management}."
+    HR3                     "Các tác vụ quản lý nhân sự khả dụng phụ thuộc vào cấp chuyên môn HR của trưởng nhóm. Mỗi mục sẽ cho biết trưởng nhóm hiện tại có đủ điểm chuyên môn cần thiết hay không.
+
+Mặc định các tùy chọn HR sẽ không làm gì cả. Cài đặt HR bạn chọn cho nhóm không thay đổi khi đổi trưởng nhóm, nhưng tác vụ nào được làm và làm tốt đến đâu sẽ phụ thuộc vào kỹ năng và chuyên môn của trưởng nhóm."
+    HR4                     "Hai nhãn đầu tiên cho biết nhóm này tốn bao nhiêu tiền lương và tháng trước đã chi bao nhiêu cho các tác vụ HR."
+    HR5                     "Bạn có thể để trưởng nhóm tự động cử nhân viên đi học.
+			
+Mức đào tạo đặt giới hạn số sao tối đa mà trưởng nhóm sẽ cho nhân viên đi học."
+    HR6                     "Các ô nhập liệu cuối cùng cho phép trưởng nhóm tự động tuyển đủ nhân viên sao cho nhóm luôn duy trì đúng số lượng ở từng vai trò chỉ định. Trưởng nhóm sẽ phụ trách toàn bộ quá trình duyệt hồ sơ.
+
+Bạn có thể rê chuột lên một số tùy chọn để xem thêm chi tiết. Đóng cửa sổ khi bạn đã xong để kết thúc hướng dẫn."
+    INVESTMENTS1            "Bắt đầu bằng cách mở cửa sổ bảo hiểm"
+    INVESTMENTS2            "Bạn có thể dùng tiền đẻ ra tiền theo hai cách: đầu tư vào cổ phiếu hoặc trái phiếu.
+
+Hãy bắt đầu bằng trái phiếu. Nhấn {H:Continue} khi bạn đã sẵn sàng."
+    INVESTMENTS3            "Đầu tư trái phiếu tức là cho vay tiền và kiếm lời từ lãi suất năm {SavingsInterest}. Đây là cách đơn giản, không rủi ro để có thu nhập nhỏ ổn định, nhược điểm là bạn không thể rút tiền trong một thời gian nếu không muốn mất lãi.
+
+Bạn có thể gửi và rút tiền bằng thanh trượt này."
+    INVESTMENTS4            "Thời gian tối thiểu trước khi được rút tiền phụ thuộc vào số tiền bạn đã gửi trong cùng năm tài chính. Bạn có thể xem các khoản gửi đang bị khóa ở khung này.
+
+Khi bạn rút tiền, ngân hàng sẽ ưu tiên rút các khoản trong tài khoản tiết kiệm không bị mất lãi trước.
+
+Lưu ý rằng tiền lãi không được chuyển thẳng vào tài khoản ngân hàng của bạn. Bạn phải tự rút qua cửa sổ này.
+
+Nhấn nút cổ phiếu để tiếp tục"
+    INVESTMENTS5            "Cổ phiếu là cách đầu tư rủi ro hơn nhiều nhưng cũng có thể mang lại lợi nhuận cao hơn hẳn trái phiếu.
+
+Bạn cần theo dõi thị trường chứng khoán mỗi tháng để tối ưu hóa khoản đầu tư chứ không thể cứ gửi rồi quên như trái phiếu.
+
+Để đầu tư vào cổ phiếu, chỉ cần nhập số tiền muốn gửi, chọn cổ phiếu rồi nhấn {H:Invest}.
+
+Bạn có thể xem và rút các khoản đầu tư hiện tại trong khung này.
+
+{H:Remember to buy high and sell low!}
+
+... Ừ, nghe hợp lý đấy."
+    LEADDESIGNERS1          "Nhà thiết kế trưởng chịu trách nhiệm nghĩ ra ý tưởng nền tảng cho mọi sản phẩm bạn quyết định phát triển.
+
+Họ có chỉ số {H:Creativity} (Sáng tạo), quyết định chất lượng ý tưởng tốt tới đâu. Nếu một nhân viên chưa có nhiều kinh nghiệm làm nhà thiết kế trưởng, chỉ số sáng tạo sẽ chưa rõ ngay từ đầu. Thanh sáng tạo sẽ thu hẹp dần khi họ tích lũy kinh nghiệm, dần hé lộ tiềm năng thật sự.
+
+Bạn có thể giao nhà thiết kế trưởng phụ trách hợp đồng để giúp làm rõ chỉ số sáng tạo mà không ảnh hưởng đến sản phẩm chính thức."
+    LEADDESIGNERS2          "Nhà thiết kế cần {H:Inspiration} (Cảm hứng) để nghĩ ra ý tưởng hay. Khi làm dự án, cảm hứng của họ sẽ vơi dần, nhưng chỉ khi xuống dưới vạch giữa thì mới thực sự ảnh hưởng đến ý tưởng.
+
+Nhà thiết kế trưởng sẽ hồi phục cảm hứng trong thời gian nghỉ giữa các công việc thiết kế. Có người hồi nhanh, có người chậm."
+    LEADDESIGNERS3          "Khả năng lên ý tưởng phụ thuộc rất lớn vào loại sản phẩm. Nhà thiết kế trưởng sẽ tăng kỹ năng với một loại phần mềm mỗi khi bạn phát hành sản phẩm họ thiết kế cho loại đó, tác động trực tiếp đến chất lượng ý tưởng.
+
+Bạn có thể rê chuột lên thanh kỹ năng để xem kỹ năng của họ với từng loại phần mềm."
+    LEADDESIGNERS4          "Khi hồ sơ năng lực ({H:Portfolio}) dày lên, các nhà thiết kế trưởng sẽ đưa ra nhiều yêu sách ({H:Demands}) hơn tương ứng với danh tiếng trên thị trường. Yêu sách sẽ xuất hiện khi đàm phán lương và bạn phải chọn giữa hai yêu sách.
+
+Những nhà thiết kế trưởng được tuyển từ khi còn trẻ, trước khi nổi tiếng, sẽ trung thành hơn với công ty đầu tiên và nhìn chung có yêu sách thấp hơn."
+    LEADDESIGNERS5          "Bạn có thể tìm nhà thiết kế trưởng theo 1 trong 3 cách:
+
+	•Tuyển các nhà thiết kế trẻ và giao làm trưởng nhóm thiết kế cho hợp đồng để xem bạn có tìm trúng nhân tài không
+	•Tìm các nhà thiết kế trưởng đang thất nghiệp trong menu tuyển dụng
+	•Lôi kéo họ từ đối thủ bằng cách nhấn nút chi tiết trong cửa sổ tổng quan công ty
+
+Bạn sẽ cần đạt một mức uy tín doanh nghiệp nhất định để tuyển được các nhà thiết kế trưởng dày dạn kinh nghiệm."
+    LEASING1                "Bắt đầu bằng cách vào {H:Build mode} bằng cách nhấn nút Xây dựng."
+    LEASING2                "Trò chơi luôn tạm dừng trong chế độ xây dựng.
+
+Khi sở hữu lô đất, bạn có thể xây và bố trí văn phòng tùy thích, còn khi đi thuê bạn chỉ có thể trang bị nội thất trong các phòng đang thuê.
+
+Nếu muốn mua đất sau này, bạn có thể di dời công ty bằng cách nhấn {H:Move company} trong cửa sổ tạm dừng hoặc dùng nút cạnh menu xây dựng.
+
+Nhấn Tiếp tục khi bạn đã sẵn sàng."
+    LEASING3                "Để bắt đầu đặt đồ đạc, bạn nên di chuyển tới tầng có phòng bạn đang thuê."
+    LEASING11               "Khi cảm thấy không còn đủ diện tích, bạn có thể thuê thêm các phòng khác bằng cách chọn phòng rồi nhấn nút thuê ở góc dưới bên trái hoặc dời công ty sang bản đồ khác.
+
+Hãy thử chọn một phòng có thể thuê ngay bây giờ. Các phòng còn trống cho thuê có phần nền màu đen."
+    LEASING12               "Bạn cũng có thể chấm dứt hợp đồng thuê bằng cách chọn các phòng đang thuê. Lưu ý rằng chấm dứt thuê sẽ bán toàn bộ nội thất trong các phòng đó, nhưng bạn có thể nhấn nút hoàn tác để lấy lại đồ.
+
+Khi đã sẵn sàng tiếp tục, hãy thoát chế độ xây dựng."
+    LEASING13               "Khi đã sẵn sàng, hãy mở cửa sổ nhân viên để bắt đầu quản lý nhân viên của bạn."
+    MANUFACTURING1          "Bắt đầu hướng dẫn bằng cách nhấn nút {H:Develop software} để mở tài liệu thiết kế."
+    MANUFACTURING2          "Một số sản phẩm bắt buộc phải sản xuất vật lý và không thể bán kỹ thuật số, ví dụ như {H:phones} và {H:gaming consoles}. Tuy nhiên, những sản phẩm này thường có rào cản gia nhập thị trường thấp hơn dù đòi hỏi vốn đầu tư ban đầu cao. Bạn cũng sẽ dễ chiều lòng khách hàng hơn bằng các tính năng phần cứng thay vì mất nhiều năm viết mã phần mềm phức tạp.
+
+Đặt gia công phần cứng rất đắt đỏ, nên bạn sẽ phải tự xây dây chuyền sản xuất nếu muốn kiếm lợi nhuận kha khá.
+
+Hãy thử chọn một {H:software type} và {H:category} yêu cầu sản xuất phần cứng, chẳng hạn như {H:console operating system}"
+    MANUFACTURING3          "Bây giờ nhấn nút {H:Manufacturing} để xem bạn cần những gì để sản xuất sản phẩm này."
+    MANUFACTURING4          "Chế độ xem {H:manufacturing view} cho biết linh kiện nào cần in và cách lắp ráp chúng.
+			
+Các linh kiện trên cùng cần được in và sẽ hiển thị số lượng {H:Component printers} bạn cần để đạt sản lượng tối đa mỗi tháng. Những linh kiện này quyết định chi phí sản xuất một bản sao sản phẩm. Các linh kiện còn lại sẽ được lắp ráp trong {H:Component assemblers} bằng những linh kiện đã in mà không tốn thêm phí.
+
+Hãy thử mở {H:Manufacturing window} ngay bây giờ và kiểm tra thẻ {H:Hardware} để xem các tác vụ sản xuất phần cứng đang hoạt động."
+    MANUFACTURING5          "Khi bạn chọn một tác vụ in trong khung này, bạn cũng sẽ thấy tổng quan các linh kiện cần thiết ngay trong cửa sổ. Bạn có thể nhấn nút {H:Pop out} và vào chế độ xây dựng để vừa xem yêu cầu vừa đặt máy in và máy lắp ráp.
+
+Sau khi xem xong cửa sổ phân phối, hãy mở {H:Build mode} để xem cách thiết lập nhà máy sản xuất của riêng bạn."
+    MANUFACTURING6          "Để thiết lập sản xuất riêng, bạn cần 3 loại máy:
+	•{H:Component printer} để in linh kiện.
+	•{H:Component assembler} để lắp ráp linh kiện và tạo ra sản phẩm cuối cùng. Máy lắp ráp chứa tối đa 20 bộ lắp ráp trước khi đẩy đi tiếp, nên hãy đặt đủ số máy cho lượng linh kiện bạn in.
+	•{H:Component recycler} ở cuối dây chuyền để tái chế mọi linh kiện từ các bộ chưa hoàn thành nếu hệ thống của bạn chưa tối ưu. Linh kiện tái chế sẽ được dùng cho các lần in sau mà không tốn phí.
+
+Lưu ý rằng mọi thùng hàng đi vào máy lắp ráp hoặc tái chế không thuộc về nó sẽ chỉ bị đẩy thẳng sang phía bên kia.
+
+Bạn sẽ tìm thấy chúng trong menu nội thất."
+    MANUFACTURING8          "Lưu ý rằng sản phẩm phải đi qua bước {H:Final assembly} mới có thể xuất xưởng. Các linh kiện trong thùng trắng sẽ không được chuyển lên pallet hay cửa kho.
+
+Khi bạn đã đặt xong máy in và máy lắp ráp rồi nối chúng bằng băng chuyền, chúng sẽ tự động được gom thành các {H:assembly lines} để bạn giao việc và quản lý trọn gói.
+
+Lưu ý bạn có thể dùng {H:Component recycler} để tách rời các dây chuyền lắp ráp vốn sẽ bị gộp chung.
+
+Hãy thử mở cửa sổ {H:Assembly lines} ngay bây giờ và xem lớp phủ dữ liệu {H:Assembly line} cùng {H:Manufacturing}."
+    MANUFACTURING9          "Lớp phủ dữ liệu {H:Assembly line} cho biết những máy in và máy lắp ráp nào đã được gom chung dựa trên màu sắc dây chuyền, bạn có thể đổi màu bằng cách nhấp trực tiếp vào ô màu trong danh sách.
+
+Lớp phủ dữ liệu {H:Manufacturing} giúp bạn hình dung cách linh kiện di chuyển qua các dây chuyền và hiệu suất hiện tại của chúng."
+    MARKETING1              "Tiếp thị cực kỳ quan trọng trong Software Inc. Sản phẩm của bạn sẽ chẳng bán được gì nếu không tiếp thị.
+
+Bạn có thể bắt đầu một chiến dịch tiếp thị bằng cách mở cửa sổ sản phẩm phát hành, chọn sản phẩm rồi nhấn nút tiếp thị"
+    MARKETING2              "Đây là cửa sổ tiếp thị.
+		
+Tiếp thị sản phẩm có thể là một hố đen ngốn tiền không đáy. Càng chi nhiều tiền, bạn càng có lợi thế lớn trước các sản phẩm cạnh tranh. Phần mềm quy mô càng lớn càng cần nhiều tiếp thị để cạnh tranh.
+
+Lưu ý rằng chi nhiều tiền tiếp thị hơn đối thủ cũng sẽ khiến họ đáp trả bằng cách chi mạnh hơn."
+    MARKETING3              "Bạn có thể đặt ngân sách để giới hạn mức chi tối đa cho tác vụ tiếp thị này. \"0\" nghĩa là không giới hạn.
+		
+Tăng ngân sách sẽ không tự tăng hiệu quả tiếp thị. Bạn cần nhiều chuyên viên tiếp thị tài năng để tiêu hết ngân sách đó một cách hiệu quả.
+
+Nếu đã hài lòng với việc chọn nhóm, nhấn {H:OK} để bắt đầu chiến dịch."
+    MARKETING4              "Kế hoạch tiếp thị mới sẽ xuất hiện dưới dạng một mục công việc ở bên phải.
+
+Sau ngày đầu tiên, mục công việc sẽ bắt đầu hiển thị tiến độ cho biết bạn đang chi bao nhiêu tiền so với nỗ lực tiếp thị ngày hôm qua.
+
+Nhấn {H:Finish} để kết thúc hướng dẫn."
+    OFFICEDANGERS1          "{H:Beware!} Văn phòng của bạn có thể bị trộm đột nhập và cháy nổ! Một khi sự cố đã xảy ra thì không thể cản lại được đâu.
+
+Nếu muốn an toàn, bạn nên chủ động phòng ngừa và giảm thiểu thiệt hại.
+
+Trước tiên, hãy bảo vệ các tổn thất tiềm ẩn bằng {H:Contents insurance}. Bắt đầu bằng cách mở {H:Insurance window}."
+    OFFICEDANGERS2          "Với bảo hiểm tài sản, bạn trả phí hàng tháng nhưng sẽ được bồi thường mọi nội thất bị mất do cháy hoặc trộm.
+			
+Càng nhiều nội thất, phí bảo hiểm càng cao.
+
+Đóng cửa sổ bảo hiểm khi đã sẵn sàng, và chúng ta sẽ tìm hiểu cách phòng trộm hiệu quả nhất."
+    OFFICEDANGERS3          "Các vụ trộm sẽ tăng cả về quy mô lẫn tần suất khi công ty phát triển. Nhân viên sẽ gọi cảnh sát bất cứ khi nào chứng kiến vụ trộm. Đáng tiếc là Sở Cảnh sát Software Inc. làm việc chậm chạp và quan liêu, nên đừng mong lấy lại được toàn bộ tài sản bị mất.
+			
+Thay vào đó, bạn có thể ngăn chặn hoàn toàn bằng cách thuê {H:Security guards} trong {H:Staff window}. Bảo vệ sẽ tuần tra lối vào tòa nhà hoặc các phòng bạn phân công để dọa kẻ trộm bỏ chạy. Bạn cũng có thể lắp camera an ninh ở lối vào kèm một bàn giám sát để một bảo vệ theo dõi được bốn vị trí cùng lúc.
+
+Bạn có thể thuê nhiều bảo vệ để trực đủ 24 giờ mà vẫn tua qua thời gian được khi chỉ có bảo vệ trong tòa nhà.
+
+Nhấn {H:Continue} để tìm hiểu về hỏa hoạn."
+    OFFICEDANGERS4          "Hỏa hoạn xảy ra khi nội thất dễ cháy bị hỏng. Khả năng gây cháy khi hỏng được hiển thị qua chỉ số {H:Flammability} trong menu xây dựng. Để ngăn cháy hoàn toàn, hãy thuê đủ nhân viên {H:Maintanence} và {H:IT-support} giữ cho nội thất không bị hỏng.
+
+Điều cực kỳ quan trọng cần nhớ là {H:Elevators don't work during fires}. Hãy luôn bố trí cầu thang bộ trong tòa nhà để nhân viên thoát hiểm.
+
+Phòng khi gặp xui rủi, hãy lắp {H:Sprinklers} trong các phòng để dập lửa nhanh hơn và {H:Fire alarms} ở phòng có nội thất dễ cháy để báo động toàn bộ tòa nhà khi có cháy."
+    PHYSICALDISTRIBUTION1   "Bạn có thể đặt mua bản vật lý cho sản phẩm bằng cách vào mục sản phẩm phát hành, chọn sản phẩm rồi nhấn nút Đặt bản sao."
+    PHYSICALDISTRIBUTION2   "Phần mềm được bán cả dưới dạng vật lý tại cửa hàng và kỹ thuật số trực tuyến. Theo thời gian, người dùng sẽ chuyển sang mua bản số và hai nền tảng sẽ dần cân bằng.
+		
+Đây là cửa sổ đặt bản sao. Nó hiển thị một số thông tin giúp bạn cân nhắc nên đặt bao nhiêu bản.
+
+Bạn sẽ phải cân đối số lượng đặt với doanh số dự kiến để tránh lỗ vốn. Bạn luôn có thể đặt ít trước rồi đặt thêm vào tháng sau.
+
+Đóng cửa sổ để tiếp tục."
+    PHYSICALDISTRIBUTION3   "Bạn cũng có thể tự in bản sao cho sản phẩm, về lâu dài sẽ rẻ hơn nhiều nhưng đòi hỏi bạn phải tự thiết lập nhiều thứ hơn. Bạn sẽ cần {H:printers}, {H:storage}, {H:conveyor belts} và {H:couriers} để vận chuyển bản sao đến cửa hàng.
+		
+Nếu đã có đủ hệ thống hậu cần cần thiết, bạn có thể nhấn nút {H:Start printing} trong cửa sổ {H:Your releases} khi đang chọn sản phẩm để bắt đầu in.
+
+Vào chế độ xây dựng để xem cách thiết lập hệ thống hậu cần in ấn."
+    PHYSICALDISTRIBUTION4   "Bạn sẽ tìm thấy máy in trong menu nội thất.
+
+Máy in nhỏ có thể đặt trực tiếp lên băng chuyền, còn máy in lớn hơn đặt dưới đất để đẩy thùng hàng sang băng chuyền sát cạnh chúng."
+    PROJECTMANAGEMENT1      "Bắt đầu bằng cách mở cửa sổ quản lý dự án."
+    PROJECTMANAGEMENT2      "Quản lý dự án cho phép bạn ủy quyền một chu kỳ phát hành cho một trưởng nhóm trong công ty, để họ lo mọi thứ từ thiết kế đến hỗ trợ sản phẩm sau khi ra mắt.
+
+Một nhóm quản lý dự án cần một trưởng nhóm có ít nhất 1 sao ở chuyên môn {H:Automation}. Người đó sẽ dành toàn bộ thời gian để duy trì dự án chạy trơn tru, nên bạn có thể xếp họ ở một nhóm riêng.
+
+Bắt đầu bằng cách chọn một trưởng nhóm điều hành dự án và đặt tên cho nhóm của bạn."
+    PROJECTMANAGEMENT3      "Bây giờ hãy xem qua từng tùy chọn để kiểm soát cách dự án được vận hành. Bạn có thể rê chuột lên từng nhãn để xem mô tả chi tiết.
+
+Lưu ý rằng một số tùy chọn có thể bị làm mờ vì trưởng nhóm chưa đạt cấp Tự động hóa cần thiết. Bạn có thể xem mỗi cấp Tự động hóa mở khóa tính năng gì bằng cách rê chuột lên các ngôi sao ở phần chuyên môn trưởng nhóm trong cửa sổ Nhân viên, cửa sổ Nhóm hoặc chi tiết Nhân viên.
+		
+Nhấn OK khi bạn đã sẵn sàng."
+    PROJECTMANAGEMENT4      "Bây giờ hãy mở cửa sổ chi tiết quản lý dự án cho dự án mới của bạn."
+    PROJECTMANAGEMENT5      "Bạn sẽ thấy một khung mới cho biết trưởng nhóm có mắc sai lầm nào gây ảnh hưởng xấu tới các dự án đang quản lý hay không.
+
+Sai lầm sẽ bắt đầu xảy ra khi thanh hiệu quả tụt xuống dưới vạch xanh dương, nhưng trưởng nhóm sẽ làm việc để tránh điều đó.
+
+Kỹ năng lãnh đạo càng cao, họ làm đầy thanh này càng nhanh.
+
+Thanh có thể được làm đầy gấp 2 lần mức cần thiết, cho phép trưởng nhóm nghỉ tối đa 2 tháng mà không tụt xuống dưới vạch nếu đã làm đầy hoàn toàn."
+    PROJECTMANAGEMENT6      "Khung dưới cùng cho biết những dự án nào đang trong hàng đợi và cho phép bạn hủy hoặc tiếp quản chúng.
+
+Trước khi dự án bắt đầu, bạn phải chọn một sản phẩm đã phát hành làm nguyên mẫu cho các dự án sau hoặc gán trực tiếp một dự án từ cửa sổ tài liệu thiết kế.
+
+Bạn cũng có thể chọn các sản phẩm cũ nếu chỉ muốn trưởng nhóm lo các việc hậu kỳ như tiếp thị, hỗ trợ, cập nhật và phân phối.
+
+Đi tới {H:Design document window}."
+    PROJECTMANAGEMENT7      "Khi thiết kế xong, hãy nhấn nút {H:Project management} thay vì nút {H:Develop} để đưa thiết kế mới vào hàng đợi dự án."
+    RESEARCH1               "Bắt đầu hướng dẫn bằng cách nhấn nút {H:Research} để mở cửa sổ nghiên cứu."
+    RESEARCH2               "Cửa sổ nghiên cứu cho phép bạn nghiên cứu một chuyên môn để mở khóa cấp công nghệ mới.
+
+Cấp công nghệ mới nhất luôn bị khóa cho đến khi bạn nghiên cứu xong, nhưng sẽ mở khóa dần khi bạn hoặc đối thủ nghiên cứu lên cấp tiếp theo.
+
+Hãy thử nhấp vào một chuyên môn ở khung bên trái."
+    RESEARCH3               "Ở bên phải bạn sẽ thấy danh sách toàn bộ cấp công nghệ hiện đã được nghiên cứu cho chuyên môn đã chọn và xem chúng có chủ sở hữu bằng sáng chế hay chưa.
+
+Ở phía dưới có nút bắt đầu nghiên cứu chuyên môn này, đòi hỏi các nhà thiết kế đạt chuyên môn cấp 3 ở đúng lĩnh vực muốn nghiên cứu.
+
+Nghiên cứu công nghệ mới trước mọi người khác sẽ cho phép bạn đăng ký bằng sáng chế nhờ nhân viên {H:Service} có chuyên môn {H:Law} cấp 3. Nếu sở hữu bằng sáng chế cho một cấp công nghệ, mọi công ty sử dụng nó sẽ phải trả tiền bản quyền từ doanh số cho bạn."
+    SERVER1                 "Bạn có thể nối hoặc ngắt kết nối máy chủ trong chế độ đi dây bằng cách nhấp vào một máy chủ rồi nhấp sang máy chủ khác. Bạn cũng có thể chọn toàn bộ máy chủ muốn nối bằng {KeyBind:MultipleSelect}, {KeyBind:SweepSelect} hoặc kéo hình chữ nhật với {KeyBind:NormalSelection}, sau đó nhấn {KeyBind:ContextMenu} và chọn {H:Connect servers}.
+
+Tải trọng đặt lên một nhóm máy chủ kết nối sẽ được chia đều cho mọi máy chủ trong nhóm. Nếu một máy chủ bị hỏng, cả nhóm sẽ ngừng hoạt động.
+
+Mở giao diện đi dây máy chủ bằng cách nhấn nút đi dây."
+    SERVER2                 "Ngoài việc kết nối máy chủ, bạn có thể dùng chế độ đi dây để xem tổng quan các kết nối máy chủ.
+		
+Thoát chế độ đi dây và mở cửa sổ máy chủ khi bạn đã sẵn sàng."
+    SERVER3                 "Từ đây bạn có thể quản lý máy chủ và kiểm tra xem chúng có bị quá nhiệt không.
+
+Nếu chọn một nhóm máy chủ, bạn sẽ thấy danh sách toàn bộ tiến trình đang chạy trên nhóm đó. Bạn có thể chuyển các tiến trình sang máy chủ khác bằng nút {H:Move Selected Processes}.
+
+Bạn cũng có thể chọn một máy chủ dự phòng để xử lý tiến trình nếu nhóm máy chủ chính bị hỏng."
+    SERVER4                 "Nếu bạn xóa hoàn toàn một nhóm máy chủ, mọi tiến trình sẽ không có nơi hỗ trợ và có thể gây hậu quả nghiêm trọng.
+		
+Nếu chuyện này xảy ra, hãy nhấn nút {H:View unsupported processes} và phân bổ lại mọi tiến trình sang máy chủ khác.
+
+Nhấn End để kết thúc hướng dẫn."
+    SIMPLEDESIGNDOCUMENT13  "Trong khi bạn đưa ra các lựa chọn, trò chơi đã tự chọn sẵn một số thiết lập ở hậu trường.
+
+Những lựa chọn tự động có thể chưa tối ưu, nhưng bạn vẫn có thể yên tâm bắt đầu phát triển ở bước này.
+
+Nếu muốn đi sâu hơn vào phần phụ thuộc, framework và nhắm chọn thị trường, bạn có thể chuyển sang bản nâng cao bằng cách nhấn {H:Advanced}, nếu không cứ nhấn {H:Develop}."
+    STAFF1                  "Bắt đầu bằng cách mở cửa sổ nhân sự phụ trợ."
+    STAFF2                  "Đây là cửa sổ nhân sự phụ trợ. Ở phía trên là danh sách nhân sự đang làm việc, bao gồm cả dài hạn và tạm thời."
+    STAFF3                  "Với các nút dưới mục {H:Permanent}, bạn có thể thuê nhân sự dài hạn để dọn dẹp, sửa chữa nội thất, v.v. Bạn có thể xem lương bằng cách rê chuột lên từng nút. Họ sẽ đến mỗi ngày một lần cho tới khi bạn cho nghỉ.
+
+Bạn có thể thay đổi giờ làm việc của họ bằng các nút trong danh sách."
+    STAFF4                  "Với các nút dưới mục {H:Temporary}, bạn có thể thuê nhân sự tạm thời. Họ sẽ ở lại đến khi xong việc hoặc đến khi bạn cho nghỉ. Rê chuột lên các nút để xem điều khoản thuê.
+
+Nhấn {H:Finish} để kết thúc hướng dẫn."
+    STOCKS1                 "Bắt đầu bằng cách mở cửa sổ chi tiết công ty để xem cổ phiếu của bạn."
+    STOCKS2                 "Ở góc trên bên phải cửa sổ công ty có một khung cho phép bạn bán cổ phần công ty mình. Giá trị công ty phụ thuộc vào tình hình kinh doanh dịch vụ và sản phẩm, quyết định bạn có thể bán tối đa bao nhiêu phần trăm.
+
+Lần đầu tiên bán cổ phần gọi là {H:Initial Public Offering} (IPO), và toàn bộ tiền của bạn cùng tiền huy động được sẽ chia thành xấp xỉ {Currency:100} cổ phần để phân bổ giữa bạn và nhà đầu tư.
+
+Bên dưới khung này là danh sách cổ phiếu bạn có thể mua bán, tùy xem công ty đó có {H:Publicly listed} hay không (tức là có đang chào bán cổ phần nào không).
+
+Hãy thử mở cửa sổ chi tiết của một công ty khác để xem họ có bao nhiêu cổ phiếu. Bạn có thể kiểm tra cột {H:Listed} trong cửa sổ công ty để xem bao nhiêu phần trăm công ty đang được bán."
+    STOCKS3                 "Sở hữu cổ phần ở một công ty sẽ mang lại {H:Dividends} (Cổ tức), nghĩa là bạn nhận được phần trăm lợi nhuận hàng tháng của họ tương ứng với tỷ lệ sở hữu. Lưu ý rằng bạn cũng phải trả cổ tức cho cổ đông của mình.
+
+Nếu sở hữu hơn {H:10%} một công ty, bạn được dùng nghiên cứu của họ trước mọi người khác; và nếu sở hữu hơn {H:25%}, bạn không phải trả tiền bản quyền khi dùng công cụ, hệ điều hành, framework hay bằng sáng chế của họ. Điều này cũng áp dụng theo chiều ngược lại.
+
+Khi sở hữu hơn {H:50%} một công ty, bạn có thể mua lại họ. Mua lại cho phép bạn tiếp quản toàn bộ tài sản hoặc biến họ thành công ty con. Công ty con vẫn hoạt động bình thường nhưng bạn có thể kiểm soát lịch phát hành và giao việc cho họ.
+
+Nếu công ty khác sở hữu hơn 50% công ty của bạn, họ có thể tiến hành {H:Hostile takeover}, cho bạn 6 tháng để kéo tỷ lệ sở hữu của họ xuống dưới 25% trước khi công ty bạn bị giải thể.
+
+Khi một công ty phá sản, toàn bộ tài sản sẽ được chia cho các cổ đông lớn."
+    SUBSIDIARY1             "Để bắt đầu hướng dẫn, hãy đảm bảo bạn đã có một công ty con và đang mở cửa sổ chi tiết của họ."
+    SUBSIDIARY2             "Bạn điều khiển công ty con chủ yếu qua cửa sổ chi tiết công ty.
+		
+Bạn có thể dùng thanh trượt để rút và gửi tiền, giống như tài khoản tiết kiệm. Rút hết tiền khỏi công ty con sẽ đóng cửa công ty đó và chuyển toàn bộ tài sản về cho bạn.
+
+Cửa sổ chi tiết cũng cho xem tổng quan các sản phẩm dự kiến phát hành và cho phép bạn hủy chúng.
+
+Nhấn Tiếp tục khi bạn đã sẵn sàng."
+    SUBSIDIARY3             "Phát triển sản phẩm sẽ tốn tài nguyên của công ty con; nếu muốn họ tập trung vào một tác vụ cụ thể hoặc kiểm soát lịch ra mắt, bạn có thể tắt quyền tự chủ của họ để tránh họ làm việc khác.
+		
+Bạn chỉ có thể giao các dự án mà công ty con thường phát triển, nên hãy chú ý các sản phẩm trước đây và dự kiến của họ. Hãy thử mở tài liệu thiết kế và chọn loại phần mềm họ thường làm."
+    SUBSIDIARY4             "Một số tác vụ cũng có thể giao cho công ty con. Cách này tốn kém và dùng nhiều tài nguyên của công ty con. Hãy để ý tùy chọn công ty khi bạn chọn nhóm cho một tác vụ.
+		
+Kết thúc hướng dẫn khi bạn đã sẵn sàng"
+    SUPPORTWORK1            "Trước khi hướng dẫn hỗ trợ có thể tiếp tục, bạn cần phát hành một sản phẩm và bắt đầu hỗ trợ cho nó.
+
+Bạn có thể mở cửa sổ {H:Your releases} và bắt đầu hỗ trợ từ đó nếu đã có sản phẩm."
+    SUPPORTWORK2            "Khi bạn phát hành một phần mềm mới, nó sẽ tạo ra một mục công việc hỗ trợ. Qua mục này bạn sẽ nhận được phiếu hỗ trợ từ khách hàng (nếu có).
+
+Hoạt động hỗ trợ không bao giờ tự kết thúc, nên bạn phải tự dừng khi thấy không còn cần thiết nữa. Hãy theo dõi lượng người dùng hoạt động để quyết định."
+    SUPPORTWORK3            "Các phiếu hỗ trợ cần được trả lời càng nhanh càng tốt để tránh phản ứng tiêu cực từ khách hàng và mất độ nhận diện thị trường.
+			
+Kỹ năng {H:Service} của nhân viên quyết định tốc độ trả lời phiếu hỗ trợ, và có ít nhất một sao ở chuyên môn {H:Support} sẽ giúp họ báo cáo lỗi.
+
+Khi lỗi được bộ phận hỗ trợ xác minh, bạn sẽ muốn sửa chúng bằng các bản cập nhật bằng cách nhấn nút {H:Update} trên tác vụ hoặc từ {H:Your releases}."
+    TEAMMANAGEMENT1         "Bắt đầu bằng cách mở cửa sổ nhóm."
+    TEAMMANAGEMENT2         "Trong cửa sổ này bạn có thể quản lý và tạo nhóm mới.
+		
+Bạn có thể thêm nhóm mới bằng cách nhập tên rồi nhấn nút ở phía dưới."
+    TEAMMANAGEMENT3         "Khi chọn một hoặc nhiều nhóm trong danh sách, bạn sẽ thấy kỹ năng trung bình và số lượng từng cấp chuyên môn của tất cả nhân viên trong các nhóm đó.
+		
+Bạn có thể đổi giờ đến và giờ về bằng cách nhập giờ mong muốn vào các ô bên trái khi đang chọn một hoặc nhiều nhóm."
+    TEAMMANAGEMENT4         "Bạn có thể đặt thời điểm bắt đầu nghỉ phép và độ giãn lịch nghỉ cho từng nhóm. Độ giãn nghỉ phép là 2 nghĩa là kỳ nghỉ của cả nhóm sẽ chia làm 2 đợt trong 2 tháng, đảm bảo lúc nào cũng có ít nhất một nửa nhân viên đi làm.
+
+Bạn có thể bật tăng ca ép tiến độ cho một nhóm để nhân viên làm nhanh hơn nhưng đổi lại sức khỏe và tâm trạng của họ sẽ giảm sút."
+    TEAMMANAGEMENT5         "Để xem tổng quan phân công vai trò của các nhóm, bạn có thể nhấn nút {H:Manage roles}.
+			
+Bạn cũng có thể đặt {H:Secondary tasks} cho mỗi nhóm. Nhân viên chỉ làm các tác vụ phụ khi không được giao tác vụ chính nào (mặc định mọi tác vụ đều là chính)."
+    TEMPERATUREREGULATION1  "Bắt đầu bằng cách vào {H:Build mode} bằng cách nhấn nút Xây dựng."
+    TEMPERATUREREGULATION2  "Văn phòng và khu lễ tân cần được điều hòa nhiệt độ để đảm bảo nhân viên và khách thấy dễ chịu.
+
+Có hai cách làm nóng và làm mát phòng: theo từng phòng riêng lẻ hoặc dùng hệ thống đường ống và cửa gió phân phối tập trung.
+
+Để điều chỉnh nhiệt độ cho văn phòng nhỏ, bạn có thể đặt {H: Small Heaters, Ceiling Fans, Electric Radiators and AC Units}, chúng sẽ làm thay đổi nhiệt độ phòng ngay lập tức. Cách này đòi hỏi bảo trì nhiều và nhanh chóng làm tăng chi phí ở các tòa nhà lớn.
+
+Nhấn {H:Continue} để nghe về giải pháp phân phối tập trung."
+    TEMPERATUREREGULATION3  "Bạn có thể dùng {H:Central Heating} và {H:Roof ACs} để phân phối khí nóng và lạnh khắp tòa nhà qua {H:Radiators} và {H:Ventilation} trong mỗi phòng. Vì bộ tản nhiệt và cửa thông gió không cần bảo trì nên sẽ giảm rất nhiều gánh nặng cho nhân viên phụ trợ.
+
+Khi đã đặt thiết bị nhiệt độ trung tâm, bạn có thể chọn nó và nhấn nút {H:Auto-buy temperature outputs} ở góc dưới bên trái để tự động lắp cửa gió và bộ tản nhiệt cho các văn phòng và khu lễ tân."
+    UPDATES1                "Bắt đầu bằng cách khởi chạy một bản cập nhật cho một sản phẩm hiện có của bạn"
+    UPDATES2                "Cập nhật sản phẩm có thể bao gồm vá các lỗi đã được đội ngũ hỗ trợ xác minh và/hoặc nâng cấp công nghệ để thu hút khách hàng mới hay giữ chân khách cũ.
+
+Không có giới hạn nào về tần suất cập nhật phần mềm. Bạn có thể tung bản vá hàng ngày nếu muốn.
+
+Nhấn nút {H:Update} khi bạn đã sẵn sàng."
+    WELCOME1                "Chào mừng đến với Software Inc.
+
+Bạn có thể kéo cửa sổ này sang chỗ khác nếu thấy vướng bằng cách nhấp giữ và kéo thanh tiêu đề.
+
+Nhấn Tiếp tục để bắt đầu hướng dẫn."
+    WELCOME2                "Bạn có thể di chuyển camera bằng {KeyBind:MoveUp}, {KeyBind:MoveLeft}, {KeyBind:MoveDown} và {KeyBind:MoveRight}, giữ {KeyBind:DragCamera} và kéo chuột, hoặc đưa chuột ra sát mép màn hình (nếu bật cuộn mép màn hình trong menu tùy chọn).
+
+Bạn có thể xoay camera bằng cách giữ {KeyBind:RotateCamera} và di chuột hoặc dùng {KeyBind:TurnUp}, {KeyBind:TurnLeft}, {KeyBind:TurnDown} và {KeyBind:TurnRight}.
+
+Bạn có thể phóng to/thu nhỏ bằng con lăn chuột hoặc {KeyBind:ZoomIn} và {KeyBind:ZoomOut}."
+    WELCOME3                "Có thể tùy chỉnh phím bấm trong menu tùy chọn, mở bằng phím Escape hoặc nhấn nút ở góc dưới bên phải và chọn \"Tùy chọn\"."
+    WELCOME4                "Ở phía trên cùng là số dư ngân hàng hiện tại của bạn. Rê chuột lên con số sẽ thấy bảng phân tích giá trị công ty."
+    WELCOME5                "Bạn có thể xem ngày giờ hiện tại ở chính giữa phía trên màn hình.
+
+Nhấp vào ngày để xem tổng quan lịch trình nhân viên và nhân sự phụ trợ."
+    WELCOME6                "Con số trên đây cho biết lượng người hâm mộ của bạn.
+
+Rê chuột lên thanh này để xem độ nhận diện thị trường ở từng mảng phần mềm. Để bán được nhiều sản phẩm hơn ở mỗi danh mục, bạn cần tăng độ nhận diện bằng cách tạo ra sản phẩm tốt và tiếp thị chúng."
+    WELCOME7                "Bên dưới đó, các ngôi sao hiển thị uy tín doanh nghiệp hiện tại.
+
+Rê chuột lên thanh để xem những yếu tố đang ảnh hưởng tới uy tín (nếu có).
+
+Bạn có thể nâng cao uy tín doanh nghiệp bằng cách làm hợp đồng hoặc nhận thỏa thuận từ các công ty khác"
+    WELCOME8                "Tại đây bạn thấy dòng tiền ra vào công ty.
+
+Vì hôm nay là ngày đầu tiên nên chưa có gì hiển thị. Nhấp vào đây sẽ mở cửa sổ tổng quan tài chính."
+    WELCOME9                "Bạn có thể điều khiển tốc độ thời gian bằng các nút này hoặc {KeyBind:Pause}, {KeyBind:Speed1}, {KeyBind:Speed2} và {KeyBind:Speed3}, vốn cũng chỉnh được trong menu tùy chọn."
+    WELCOME10               "Các thông báo quan trọng sẽ xuất hiện ở bên trái.
+
+Một số thông báo có thể nhấp vào để xem chi tiết. Bạn có thể nhấp chuột phải vào thông báo để xóa."
+    WELCOME11               "Toàn bộ điều khiển và cửa sổ của bạn đều nằm ở góc dưới bên trái này."
+    WELCOME12               "Hãy nhớ: Bạn luôn có thể khởi động lại bất kỳ hướng dẫn nào từ menu tùy chọn.
+
+Nếu chưa biết làm gì tiếp theo, hãy xem mục {H:Tasks} để hoàn thành và nhận các phần thưởng hấp dẫn.
+
+Khi đã sẵn sàng, hãy bắt đầu xây dựng văn phòng bằng cách vào {H:Build mode}."
+    }

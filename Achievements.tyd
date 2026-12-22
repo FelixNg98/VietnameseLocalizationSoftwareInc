@@ -1,0 +1,45 @@
+FULLMETAAchievement
+    [
+    "Đi sâu hơn nữa"
+    "Làm tựa game trong game với đúng công ty và nhà phát triển đó"
+    ]
+
+FIREPERISHAchievement   [ "Mọi chuyện vẫn ổn"; "Để có người thiệt mạng trong một vụ hỏa hoạn" ]
+
+MORETIMEAchievement     [ "Cần thêm thời gian"; "Chơi suốt 10 năm với chế độ 8 ngày mỗi tháng" ]
+
+LIFETIMEAchievement     [ "Cả một đời người"; "Chơi suốt 80 năm" ]
+
+FPSEASONAchievement     [ "Khung hình theo mùa"; "Có hơn 500 nhân viên" ]
+
+EMPLOYEESUITAchievement [ "Công ty tệ hại"; "Bị 10 nhân viên kiện tập thể" ]
+
+SPIFFBREAKAchievement
+    [
+    "Khá là tuyệt đấy chứ"
+    "Hủy dự án sau khi nhận tài trợ từ nhà phát hành và thắng kiện"
+    ]
+
+POLICEDRONEAchievement
+    [
+    "Oh yeah!"
+    "Để máy bay không người lái của cảnh sát phá tường vào tịch thu kim loại quý"
+    ]
+
+BUYPLAYERAchievement    [ "PvPayout"; "Mua lại công ty của một người chơi khác" ]
+
+PROPERCOOPAchievement
+    [
+    "Đồng tối ưu"
+    "Phát hành một sản phẩm có tỷ lệ chia doanh thu xấp xỉ nhau với những người chơi khác"
+    ]
+
+DEDICATIONAchievement   [ "Số cứ thế tăng"; "Phát hành 10 hậu bản cho cùng một IP" ]
+
+BUYOUTSTREAKAchievement [ "Chộp gọn!"; "Thâu tóm 5 công ty trong vòng một năm" ]
+
+COPYGOLDAchievement     [ "CTRL-C CTRL-$"; "Cố gắng nhân đôi kim loại quý trong chế độ xây dựng" ]
+
+PLATINUMAchievement [ "Huyền thoại"; "Giành giải bạch kim bằng cách chiến thắng 5 năm liên tiếp" ]
+
+FEATURECREEPAchievement     [ "Lạm phát tính năng"; "Tương tác với toàn bộ tính năng của trò chơi {FeaturesLeft}" ]

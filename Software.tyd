@@ -1,0 +1,938 @@
+SoftwareCategoryDefault [ "Mặc định"; "" ]
+
+Software
+    {
+    OperatingSystem
+        [
+        "Hệ điều hành"
+        "Hệ điều hành là loại phần mềm lớn nhất trong Software Inc.
+Hầu hết phần mềm đều cần Hệ điều hành để chạy. Khi người dùng ngừng mua một dòng Hệ điều hành, họ cũng sẽ ngừng mua phần mềm dành cho nó."
+        ]
+    Features
+        [
+        Feature { System "Hệ thống" }
+        Feature
+            {
+            Multitasking
+                [
+                "Đa nhiệm"
+                "Cho phép người dùng giả vờ như mình làm được nhiều việc cùng lúc bằng cách mở sẵn nhiều ứng dụng"
+                ]
+            }
+        Feature { Useraccounts "Tài khoản người dùng" }
+        Feature
+            {
+            Name  "Plug'n'Play"
+            Value
+                [
+                "Plug'n'Play"
+                "Cho phép người dùng tương tác với hệ điều hành theo bất kỳ cách nào"
+                ]
+            }
+        Feature { Fileencryption "Mã hóa tệp" }
+        Feature { Systemrecovery "Khôi phục hệ thống" }
+        Feature
+            {
+            Virtualization [ "Ảo hóa"; "Tôi cài một hệ điều hành bên trong hệ điều hành của bạn, v.v." ]
+            }
+        Feature { Codesigning "Ký mã nguồn" }
+        Feature { Hardware "Phần cứng" }
+        Feature
+            {
+            Touch
+                [
+                "Cảm ứng"
+                "Trên bề mặt không bao giờ là đủ dấu vân tay dính mỡ"
+                ]
+            }
+        Feature { Fingerprintscanner "Cảm biến vân tay" }
+        Feature
+            {
+            Vibration [ "Rung"; "Thiết bị kêu brrr" ]
+            }
+        Feature
+            {
+            Wirelesscommunication [ "Giao tiếp không dây"; "Không thể vấp ngã vì sóng điện từ" ]
+            }
+        Feature
+            {
+            Removabledrive
+                [
+                "Ổ đĩa rời"
+                "Chúng ta lưu game trên thẻ nhớ và lưu game trên ổ cứng"
+                ]
+            }
+        Feature
+            {
+            Standardizedinput
+                [
+                "Đầu vào chuẩn hóa"
+                "Bạn sẽ cần bàn phím để làm game ngay trên máy chơi game của mình"
+                ]
+            }
+        Feature
+            {
+            Superoptimization
+                [
+                "Siêu tối ưu hóa"
+                "Tốn thêm thời gian khi phát triển phần mềm để tiết kiệm tiền khi đặt phần cứng (Bỏ chi phí phụ khi đặt in sản phẩm)"
+                ]
+            }
+        Feature { Interface "Giao diện" }
+        Feature { Customthemes "Giao diện tùy chỉnh" }
+        Feature { Windowingsystem "Hệ thống cửa sổ" }
+        Feature { Unifiedsearch "Tìm kiếm hợp nhất" }
+        Feature { Themes "Chủ đề" }
+        Feature { Widgets "Tiện ích" }
+        Feature { Notifications "Thông báo" }
+        Feature { 3Drendering "Kết xuất 3D" }
+        Feature { Audio "Âm thanh" }
+        Feature { Surroundsound "Âm thanh vòm" }
+        Feature { Speechrecognition "Nhận diện giọng nói" }
+        Feature
+            {
+            Microphonesurveillance
+                [
+                "Nghe lén qua micro"
+                "Lắng nghe các cuộc trò chuyện của người dùng để tìm và sửa lỗi trước khi bị báo cáo, với rủi ro bị phát hiện"
+                ]
+            }
+        Feature
+            {
+            Network
+                [
+                "Mạng"
+                "Không có tính năng tiện lợi này thì người lạ khắp thế giới làm sao chọc phá nhau được?"
+                ]
+            }
+        Feature
+            {
+            Auto-update
+                [
+                "Tự động cập nhật"
+                "Vá lỗi, bảo mật chống phần mềm độc hại và khởi động lại ngay giữa bài luận 60 trang chưa lưu"
+                ]
+            }
+        Feature { Appstore "Kho ứng dụng" }
+        Feature { Cloudbackup "Sao lưu đám mây" }
+        Feature { Wireless "Không dây" }
+        Feature
+            {
+            Motiondetection
+                [
+                "Nhận diện chuyển động"
+                "Ai mà chẳng muốn cần điều khiển cắm thẳng vào màn hình TV chứ?"
+                ]
+            }
+        Feature { Built-inspeaker "Loa tích hợp" }
+        Feature { RGBLighting "Đèn RGB" }
+        ]
+    Categories
+        [
+        Category
+            {
+            Computer [ "Máy tính"; "Đặt trên bàn" ]
+            }
+        Category
+            {
+            Console [ "Console"; "Cho TV" ]
+            }
+        Category
+            {
+            Phone [ "Điện thoại"; "Bỏ túi" ]
+            }
+        Category { Joystick "Tay cầm" }
+        ]
+    Components
+        [
+        Component { Plastic "Nhựa" }
+        Component { Antenna "Ăng-ten" }
+        Component { Motherboard "Bo mạch chủ" }
+        Component { Drivebay "Khay ổ đĩa" }
+        Component { Controller "Bộ điều khiển" }
+        Component { Case "Vỏ máy" }
+        Component { Deviceinput "Đầu vào thiết bị" }
+        Component { Touchsensor "Cảm biến chạm" }
+        Component { Vibration "Rung" }
+        Component { Screen "Màn hình" }
+        Component { Fingerprintscanner "Cảm biến vân tay" }
+        Component { Gyroscope "Con quay hồi chuyển" }
+        Component { Smallbatterypack "Pin nhỏ" }
+        Component { Mediumbatterypack "Pin vừa" }
+        Component { Bigbatterypack "Pin lớn" }
+        Component { Rumbleunit "Bộ rung" }
+        Component { Speaker "Loa" }
+        Component { LED "LED" }
+        ]
+    }
+
+Software
+    {
+    2DEditor
+        [
+        "Trình chỉnh sửa 2D"
+        "Chương trình cho phép bạn xử lý các mảng thông tin màu 2 chiều"
+        ]
+    Features
+        [
+        Feature
+            {
+            2Dgraphics [ "Đồ họa 2D"; "Có vẻ khá thiết yếu cho loại phần mềm này" ]
+            }
+        Feature
+            {
+            Vectorgraphics [ "Đồ họa vector"; "Đưa vài đường thẳng vào trong các điểm ảnh" ]
+            }
+        Feature
+            {
+            Proceduralshapes [ "Hình khối thủ tục"; "Ai mà muốn tự vẽ hình chữ nhật bằng tay chứ?" ]
+            }
+        Feature { Layers "Lớp (Layer)" }
+        Feature { Dynamicbrushes "Cọ vẽ động" }
+        Feature { Levelsandcurves "Mức sáng và đường cong" }
+        Feature
+            {
+            Imageeffects [ "Hiệu ứng hình ảnh"; "Cần thêm hiệu ứng xoáy" ]
+            }
+        Feature { Textrendering "Hiển thị văn bản" }
+        Feature { Brushpresets "Cọ vẽ mẫu" }
+        Feature { Brushstrokesmoothing "Làm mượt nét cọ" }
+        Feature { Clipart "Ảnh minh họa" }
+        Feature
+            {
+            Liquify [ "Làm biến dạng"; "Kéo giãn và uốn nắn điểm ảnh của bạn" ]
+            }
+        Feature
+            {
+            Healingbrush
+                [
+                "Cọ phục hồi"
+                "Xóa mụn, đốm, vết bẩn, người, tòa nhà, v.v."
+                ]
+            }
+        Feature
+            {
+            Beautify
+                [
+                "Làm đẹp"
+                "Tâng bốc người dùng bằng cách làm họ trông đẹp hơn trong ảnh, để họ đỡ hoàn tiền sản phẩm của bạn"
+                ]
+            }
+        Feature { System "Hệ thống" }
+        Feature
+            {
+            RAWimageimport
+                [
+                "Nhập ảnh RAW"
+                "Nếu bạn cần vắt thêm chút màu sắc từ chính màu sắc của mình"
+                ]
+            }
+        Feature { Drawingtabletsupport "Hỗ trợ bảng vẽ" }
+        ]
+    }
+
+Software
+    {
+    3DEditor [ "Trình chỉnh sửa 3D"; "Về cơ bản là các điểm trong không gian" ]
+    Features
+        [
+        Feature { 3Dgraphics "Đồ họa 3D" }
+        Feature
+            {
+            Sculpting [ "Điêu khắc"; "Giả vờ như các điểm là đất sét" ]
+            }
+        Feature
+            {
+            Pathtracing [ "Dò đường tia"; "Bắn tia sáng vào các điểm để tạo ra hình ảnh" ]
+            }
+        Feature
+            {
+            Skinning [ "Gắn da (Skinning)"; "Khiến các điểm tự chuyển động" ]
+            }
+        Feature
+            {
+            Proceduralobjects [ "Đối tượng thủ tục"; "Tạo ra các điểm một cách thần kỳ" ]
+            }
+        Feature
+            {
+            Physicssimulation [ "Mô phỏng vật lý"; "Khiến các điểm tương tác với nhau" ]
+            }
+        Feature
+            {
+            Liquidsimulation [ "Mô phỏng chất lỏng"; "Đổ tràn các điểm ra khắp nơi" ]
+            }
+        Feature
+            {
+            Hairsimulation [ "Mô phỏng tóc"; "Nối các đường giữa những điểm" ]
+            }
+        Feature
+            {
+            Particles [ "Hạt (Particles)"; "Phun các điểm ra khắp nơi" ]
+            }
+        Feature
+            {
+            Booleanoperations [ "Phép toán Boolean"; "Nếu điểm và điểm thì ra điểm" ]
+            }
+        Feature
+            {
+            Meshsubdivision [ "Chia lưới"; "Thêm các điểm vào giữa những điểm" ]
+            }
+        Feature
+            {
+            Inversekinematics [ "Động học ngược"; "Đặt vị trí các điểm gọn gàng giữa các điểm khác" ]
+            }
+        Feature
+            {
+            Bitmining
+                [
+                "Đào coin"
+                "Đào bitcoin bằng GPU của người dùng để kiếm thêm {Currency:0.1} mỗi người dùng hoạt động, với rủi ro bị phát hiện"
+                ]
+            }
+        Feature { System "Hệ thống" }
+        Feature
+            {
+            GPUrendering [ "Kết xuất bằng GPU"; "Dùng phần cứng điểm để tạo điểm nhanh hơn" ]
+            }
+        Feature
+            {
+            Motioncapture [ "Ghi hình chuyển động"; "Chuyển chuyển động ngoài đời thành chuyển động của điểm" ]
+            }
+        ]
+    }
+
+Software
+    {
+    AudioTool
+        [
+        "Công cụ âm thanh"
+        "Công cụ âm thanh dùng để thu âm và phối trộn hiệu ứng âm thanh cũng như âm nhạc."
+        ]
+    Features
+        [
+        Feature
+            {
+            Audio [ "Âm thanh"; "Những thứ tạo ra âm thanh" ]
+            }
+        Feature { Synthesizer "Bộ tổng hợp âm thanh" }
+        Feature { Delayandreverb "Trễ và vang" }
+        Feature { EQandcompression "EQ và nén âm" }
+        Feature { Ampsimulation "Mô phỏng ampli" }
+        Feature { Wavepitchandstretch "Chỉnh cao độ và kéo giãn sóng âm" }
+        Feature
+            {
+            Autotune [ "Autotune"; "Nó có tồn tại đấy" ]
+            }
+        Feature { Synthesizerpresets "Mẫu bộ tổng hợp" }
+        Feature { Soundbank "Ngân hàng âm thanh" }
+        Feature
+            {
+            Interface [ "Giao diện"; "Cung cấp phần hình ảnh cho phần âm thanh của người dùng" ]
+            }
+        Feature { Multi-trackediting "Chỉnh sửa đa rãnh" }
+        Feature { Channelmixer "Bộ trộn kênh" }
+        Feature { Noteeditor "Trình chỉnh sửa nốt nhạc" }
+        Feature { Spectrumanalyzer "Máy phân tích phổ âm" }
+        Feature { Racksimulation "Mô phỏng tủ rack" }
+        Feature
+            {
+            System [ "Hệ thống"; "Tương tác với hệ thống bên dưới" ]
+            }
+        Feature { Audiocodecs "Bộ mã hóa âm thanh" }
+        Feature { MIDIdeviceinput "Đầu vào thiết bị MIDI" }
+        Feature { Effectplug-ins "Plugin hiệu ứng" }
+        Feature
+            {
+            Includedsoundcard
+                [
+                "Kèm card âm thanh"
+                "Bản vật lý mang lại thêm 50% giá bán, nhưng mỗi bản tốn thêm {Currency:10} chi phí sản xuất"
+                ]
+            }
+        ]
+    }
+
+Software
+    {
+    Game       [ "Trò chơi"; "Nghệ thuật tương tác." ]
+    Features
+        [
+        Feature { Gamedesign "Thiết kế game" }
+        Feature { Openworld "Thế giới mở" }
+        Feature
+            {
+            Physics [ "Vật lý"; "Mấy thứ nảy qua nảy lại" ]
+            }
+        Feature
+            {
+            Dialogtrees
+                [
+                "Cây hội thoại"
+                "Cho người chơi tiếng nói, rồi lại để nhân vật trong game nói hơi khác đi một chút"
+                ]
+            }
+        Feature
+            {
+            Branchingstory
+                [
+                "Cốt truyện phân nhánh"
+                "Nhiều con đường khác nhau nhưng cuối cùng đều dẫn về cùng một đích"
+                ]
+            }
+        Feature
+            {
+            Modsupport [ "Hỗ trợ mod"; "Bạn có thể mod bỏ luôn tính năng này khỏi game nếu muốn" ]
+            }
+        Feature { Customizablecharacter "Tùy chỉnh nhân vật" }
+        Feature { 2DGraphics "Đồ họa 2D" }
+        Feature
+            {
+            AdvancedHUD [ "HUD nâng cao"; "Thêm một ít giao diện nữa vào game của bạn" ]
+            }
+        Feature
+            {
+            Post-processing [ "Hậu kỳ hình ảnh"; "\#Bloom" ]
+            }
+        Feature
+            {
+            ReverseUno [ "Lá bài đảo chiều"; "Hủy bỏ quyền sở hữu IP của nhà thiết kế trưởng khi phát hành" ]
+            }
+        Feature { 3DGraphics "Đồ họa 3D" }
+        Feature { Shadows "Đổ bóng" }
+        Feature { Cutscenes "Cắt cảnh" }
+        Feature
+            {
+            VR [ "VR"; "Thực tế ảo" ]
+            }
+        Feature { Facialanimations "Biểu cảm khuôn mặt" }
+        Feature { Proceduralgeneration "Tạo ngẫu nhiên theo thủ tục" }
+        Feature
+            {
+            Wackyphysics
+                [
+                "Vật lý điên rồ"
+                "Tăng hiệu quả tiếp thị ngày ra mắt nhờ video lan truyền bằng cách cài vài lỗi vào vật lý"
+                ]
+            }
+        Feature { Audio "Âm thanh" }
+        Feature { Recordeddialog "Lồng tiếng hội thoại" }
+        Feature { Adaptivemusic "Nhạc nền thích ứng" }
+        Feature
+            {
+            Digitalexclusivemusic
+                [
+                "Nhạc độc quyền bản số"
+                "Chuyển một phần doanh số vật lý sang bản số, đồng thời làm giảm một phần doanh số vật lý"
+                ]
+            }
+        Feature
+            {
+            Multiplayer
+                [
+                "Chơi mạng"
+                "Tạo điều kiện cho thiếu niên khắp thế giới hét những lời khó nghe vào nhau"
+                ]
+            }
+        Feature
+            {
+            MMO [ "MMO"; "Trò chơi trực tuyến nhiều người chơi quy mô lớn" ]
+            }
+        Feature { Newdialog "Hội thoại mới" }
+        Feature { Newcutscenes "Cắt cảnh mới" }
+        Feature
+            {
+            Charactercustomization [ "Tùy biến nhân vật"; "Hói cũng là một kiểu tóc" ]
+            }
+        Feature { Newstoryline "Cốt truyện mới" }
+        Feature
+            {
+            Sportsteams [ "Đội thể thao"; "Thêm vài dòng vào bảng tính rồi coi như xong" ]
+            }
+        Feature { Music "Âm nhạc" }
+        Feature
+            {
+            Guns [ "Súng ống"; "Có lẽ bạn có thể thêm khẩu nào bắn nghe vui tai hơn chút" ]
+            }
+        Feature { Playablecharacters "Nhân vật điều khiển được" }
+        Feature
+            {
+            Map [ "Bản đồ"; "Khiến thế giới mở của bạn còn mở rộng hơn nữa" ]
+            }
+        Feature { Bossfights "Đấu trùm" }
+        Feature { Environmentobjects "Vật thể môi trường" }
+        Feature { Sprites "Sprite" }
+        Feature { Proceduralparameters "Tham số thủ tục" }
+        Feature { AIarchetypes "Hình mẫu AI" }
+        ]
+    Categories
+        [
+        Category
+            {
+            RPG [ "RPG"; "Nhập vai" ]
+            }
+        Category { Adventure "Phiêu lưu" }
+        Category
+            {
+            Simulation [ "Mô phỏng"; "Bạn đang chơi một cái đấy!" ]
+            }
+        Category { Sports "Thể thao" }
+        Category
+            {
+            RTS [ "RTS"; "Chiến thuật thời gian thực" ]
+            }
+        Category
+            {
+            FPS [ "FPS"; "Bắn súng góc nhìn thứ nhất" ]
+            }
+        Category
+            {
+            Expansionpack [ "Bản mở rộng"; "Tuyệt quá" ]
+            }
+        ]
+    }
+
+Software
+    {
+    OfficeSoftware [ "Phần mềm văn phòng"; "Cho mọi nhu cầu làm việc văn phòng của bạn" ]
+    Features
+        [
+        Feature
+            {
+            Interface [ "Giao diện"; "Không thể làm tài liệu văn phòng nếu bạn không nhìn thấy chúng" ]
+            }
+        Feature
+            {
+            Equationrendering
+                [
+                "Hiển thị phương trình"
+                "y=(1/(σ·sqrt(2·π)))e^(-(x-μ)^2/(2·σ^2))... Trông không đẹp lắm nhỉ?"
+                ]
+            }
+        Feature
+            {
+            Autopagelayout
+                [
+                "Tự động dàn trang"
+                "Tức là tốn 30 phút cố nhét cái ảnh vào đúng chỗ"
+                ]
+            }
+        Feature { Chartsandgraphs "Biểu đồ và đồ thị" }
+        Feature
+            {
+            Clipart [ "Ảnh minh họa"; "*Người que chỉ vào biểu đồ*" ]
+            }
+        Feature
+            {
+            Animations
+                [
+                "Hiệu ứng động"
+                "Chỉ toàn slide và chữ trượt vào từ đủ mọi hướng và góc độ"
+                ]
+            }
+        Feature { Slidetemplates "Mẫu slide" }
+        Feature { Vectorgraphics "Đồ họa vector" }
+        Feature
+            {
+            Virtualassistant [ "Trợ lý ảo"; "Giúp các báo cáo lỗi tự giải quyết từ từ" ]
+            }
+        Feature { System "Hệ thống" }
+        Feature
+            {
+            Spellcheck [ "Kiểm tra chính tả"; "Khiến bất kỳ ai cũng trông chuyên nghiệp hơn nữa" ]
+            }
+        Feature
+            {
+            Interactiveslides
+                [
+                "Slide tương tác"
+                "Tới mức này thì thà làm luôn một trang web cho rồi"
+                ]
+            }
+        Feature
+            {
+            Dictionary [ "Từ điển"; "Khiến bất kỳ ai cũng trông chuyên nghiệp" ]
+            }
+        Feature
+            {
+            Thesaurus [ "Từ điển đồng nghĩa"; "Khiến bất kỳ ai cũng trông chuyên nghiệp hơn" ]
+            }
+        Feature { Financialmathlibrary "Thư viện toán tài chính" }
+        Feature { Geometricmathlibrary "Thư viện toán hình học" }
+        Feature
+            {
+            Datemanipulation
+                [
+                "Xử lý ngày tháng"
+                "Hôm nay trừ đi 10 tháng 6 năm 2014 là ngày nào? Bạn đang nhìn nó đấy"
+                ]
+            }
+        Feature { Scripting "Viết kịch bản (Scripting)" }
+        Feature { Network "Mạng" }
+        Feature { Cloudbackup "Sao lưu đám mây" }
+        Feature { Databaseconnections "Kết nối cơ sở dữ liệu" }
+        Feature { Audioplayback "Phát âm thanh" }
+        Feature
+            {
+            Soundeffectlibrary
+                [
+                "Thư viện hiệu ứng âm thanh"
+                "Mang lại sự phấn khích cực kỳ không cần thiết cho bài thuyết trình của bạn!"
+                ]
+            }
+        Feature
+            {
+            Soundeffects
+                [
+                "Hiệu ứng âm thanh"
+                "Sẽ có ai đó thích bài thuyết trình này, nhưng không phải tôi"
+                ]
+            }
+        Feature { Mathlibrary "Thư viện toán học" }
+        Feature
+            {
+            Fonts [ "Phông chữ"; "<b><color=\#FF0000>Papyrus</color></b>" ]
+            }
+        Feature { Documenttemplates "Mẫu tài liệu" }
+        Feature
+            {
+            Charts
+                [
+                "Biểu đồ"
+                "Lồng một biểu đồ cây vào biểu đồ tiến trình này chắc sẽ cứu nổi báo cáo thường niên đấy"
+                ]
+            }
+        ]
+    Categories
+        [
+        Category { ContentPack "Gói nội dung" }
+        ]
+    }
+
+Software
+    {
+    Antivirus
+        [
+        "Phần mềm diệt virus"
+        "Bảo vệ máy tính khỏi những kẻ phá rối kỹ thuật số kể từ khi việc đó bắt đầu hái ra tiền."
+        ]
+    Features
+        [
+        Feature
+            {
+            Systemscanning [ "Quét hệ thống"; "Bảo vệ khỏi các mối đe dọa cục bộ" ]
+            }
+        Feature
+            {
+            Filescanner
+                [
+                "Quét tệp"
+                "Quét virus chạy nền gây ra những pha khóa tệp ngẫu nhiên đầy hài hước"
+                ]
+            }
+        Feature
+            {
+            Applicationscanner
+                [
+                "Quét ứng dụng"
+                "Quét mã độc chạy nền gây ra những pha sập ứng dụng ngẫu nhiên đầy hài hước"
+                ]
+            }
+        Feature
+            {
+            Anti-theft [ "Chống trộm"; "Sao không cho máy tính biết khi nó bị đánh cắp chứ" ]
+            }
+        Feature
+            {
+            Fileencryption
+                [
+                "Mã hóa tệp"
+                "Tốt nhất nên khóa kỹ công thức làm bánh quy bí mật kia lại!"
+                ]
+            }
+        Feature
+            {
+            Interface [ "Giao diện"; "Bảo vệ khỏi các mối đe dọa về trải nghiệm sử dụng" ]
+            }
+        Feature { Malwarealerts "Cảnh báo mã độc" }
+        Feature { Hackingalerts "Cảnh báo xâm nhập" }
+        Feature { Filequarantine "Cách ly tệp" }
+        Feature
+            {
+            Passwordmanagement
+                [
+                "Quản lý mật khẩu"
+                "Tránh làm ngập hộp thư đến với yêu cầu đặt lại mật khẩu"
+                ]
+            }
+        Feature
+            {
+            Networking [ "Mạng"; "Bảo vệ khỏi các mối đe dọa bên ngoài" ]
+            }
+        Feature { Portblocking "Chặn cổng" }
+        Feature
+            {
+            Applicationaccesscontrol
+                [
+                "Kiểm soát quyền ứng dụng"
+                "Solitaire Extreme không cần truy cập vào tệp hệ thống của bạn đâu"
+                ]
+            }
+        Feature { IPfiltering "Lọc IP" }
+        Feature
+            {
+            Anti-spam
+                [
+                "Chống thư rác"
+                "Nhận ít cơ hội vàng từ mấy người họ hàng thất lạc lâu năm hơn"
+                ]
+            }
+        Feature
+            {
+            Adblocker [ "Chặn quảng cáo"; "Loại bỏ những thứ khiến trang tin tức không thể đọc nổi" ]
+            }
+        Feature
+            {
+            Virusdatabase
+                [
+                "Cơ sở dữ liệu virus"
+                "Tự động cập nhật danh sách nhận diện virus mới nhất cho người dùng"
+                ]
+            }
+        Feature
+            {
+            Datamining
+                [
+                "Khai thác dữ liệu"
+                "Bán dữ liệu người dùng để kiếm thêm {Currency:0.25} mỗi người dùng hoạt động, với rủi ro bị phát hiện"
+                ]
+            }
+        ]
+    }
+
+Software
+    {
+    LogisticsApplication "Ứng dụng hậu cần"
+    Features
+        [
+        Feature { Commandline "Dòng lệnh" }
+        Feature { Third-partyintegration "Tích hợp bên thứ ba" }
+        Feature { Paymentprocessing "Xử lý thanh toán" }
+        Feature { Businessoptimizationalgorithms "Thuật toán tối ưu doanh nghiệp" }
+        Feature { Userinterface "Giao diện người dùng" }
+        Feature { Prettyicons "Biểu tượng đẹp mắt" }
+        Feature { Databasemanagement "Quản lý cơ sở dữ liệu" }
+        Feature { Productdatabase "Cơ sở dữ liệu sản phẩm" }
+        Feature { Inventorymanagement "Quản lý kho" }
+        Feature { Employeemanagement "Quản lý nhân viên" }
+        ]
+    }
+
+Software
+    {
+    Website  "Trang web"
+    Features
+        [
+        Feature { Staticpages "Trang tĩnh" }
+        Feature { Icons "Biểu tượng" }
+        Feature { Pagelayout "Bố cục trang" }
+        Feature { Pagestyling "Định kiểu trang" }
+        Feature { Customfont "Phông chữ tùy chỉnh" }
+        Feature { Dynamicpages "Trang động" }
+        Feature { Useraccounts "Tài khoản người dùng" }
+        Feature { Messageboard "Diễn đàn" }
+        Feature { Store "Cửa hàng" }
+        Feature { Backendapplication "Ứng dụng backend" }
+        ]
+    }
+
+Software
+    {
+    GameAssets "Tài nguyên game"
+    Features
+        [
+        Feature { 2Dart "Mỹ thuật 2D" }
+        Feature { Userinterfacegraphics "Đồ họa giao diện người dùng" }
+        Feature { Conceptart "Tranh ý tưởng" }
+        Feature { Soundeffects "Hiệu ứng âm thanh" }
+        Feature { Music "Âm nhạc" }
+        Feature { Writtendialogue "Kịch bản hội thoại" }
+        Feature { 3Dmodels "Mô hình 3D" }
+        Feature { Textures "Kết cấu bề mặt" }
+        Feature { Environments "Môi trường" }
+        Feature { Riggingandanimation "Gắn xương và hoạt ảnh" }
+        ]
+    }
+
+Software
+    {
+    EmbeddedSystem "Hệ thống nhúng"
+    Features
+        [
+        Feature { Clock "Đồng hồ" }
+        Feature { Thermostat "Bộ điều nhiệt" }
+        Feature { Camera "Camera" }
+        Feature { Speaker "Loa" }
+        Feature { Motor "Động cơ" }
+        Feature { Display "Màn hình" }
+        Feature { GPS "GPS" }
+        Feature { Hardwareinterface "Giao tiếp phần cứng" }
+        Feature { Userinterface "Giao diện người dùng" }
+        ]
+    Components
+        [
+        Component { Thermostat "Bộ điều nhiệt" }
+        Component { Camera "Camera" }
+        Component { Speaker "Loa" }
+        Component { Motor "Động cơ" }
+        Component { Display "Màn hình" }
+        Component { GPS "GPS" }
+        Component { USB "USB" }
+        Component { Board "Bảng mạch" }
+        Component { Case "Vỏ máy" }
+        ]
+    }
+
+Software
+    {
+    Distributionplatform "Nền tảng phân phối"
+    Features
+        [
+        Feature { Platform "Nền tảng" }
+        Feature
+            {
+            Filemanagement
+                [
+                "Quản lý tệp"
+                "Đảm bảo người dùng không cần phải nắm rõ tường tận cấu trúc thư mục trên máy tính"
+                ]
+            }
+        Feature
+            {
+            Recommendationsystem
+                [
+                "Hệ thống gợi ý"
+                "Biết đâu mọi người chưa mua <Color=\#0000FF>Máy Tính</Color> <Color=\#FF0000>Sắc Màu</Color> <Color=\#00FF00>4</Color> chỉ vì họ chưa biết nó tồn tại thôi"
+                ]
+            }
+        Feature
+            {
+            PlatformSDK [ "SDK nền tảng"; "Sao không cho các ứng dụng khác nghịch ngợm ứng dụng của bạn chứ?" ]
+            }
+        Feature { Interface "Giao diện" }
+        Feature { Librarymanagement "Quản lý thư viện" }
+        Feature
+            {
+            Reviewsystem [ "Hệ thống đánh giá"; "9/10 - Có một chút gì đó cho tất cả mọi người" ]
+            }
+        Feature { Networking "Mạng" }
+        Feature { Cloudsync "Đồng bộ đám mây" }
+        Feature
+            {
+            Socialfeatures
+                [
+                "Tính năng mạng xã hội"
+                "Bạn bè, trò chuyện, diễn đàn và các cách khác để phát tán ảnh mèo"
+                ]
+            }
+        Feature { Voicechat "Trò chuyện thoại" }
+        Feature
+            {
+            Deltapatching
+                [
+                "Vá vi sai (Delta patching)"
+                "Hóa ra bạn chỉ cần cập nhật những thứ đã thay đổi"
+                ]
+            }
+        Feature
+            {
+            Remotestreaming
+                [
+                "Truyền phát từ xa"
+                "Công nghệ băng thông cao cuối cùng đã cho phép người dùng phát bảng tính yêu thích của mình lên TV phòng khách ở độ phân giải Full HD"
+                ]
+            }
+        ]
+    }
+
+Hardware
+    {
+    TestJoystick       "Tay cầm"
+    Height             "Chiều cao"
+    Depth              "Chiều sâu"
+    Width              "Chiều rộng"
+    LengthMod          "Hệ số chiều dài"
+    SkewBottom         "Độ nghiêng đáy"
+    SkewTop            "Độ nghiêng đỉnh"
+    Corners            "Góc"
+    Curve              "Độ cong"
+    CurveTop           "Độ cong đỉnh"
+    Bend               "Độ uốn"
+    IndentationTop     "Vết lõm đỉnh"
+    IndentationBottom  "Vết lõm đáy"
+    Bump               "Chỗ lồi"
+    Handles            "Tay nắm"
+    HandlesThickness   "Độ dày tay nắm"
+    TriggerBase        "Đế nút cò"
+    BackMiddle         "Giữa mặt sau"
+    BackFingerspace    "Khe ngón tay mặt sau"
+    Roundness          "Độ tròn"
+    FaceCurve          "Độ cong mặt trước"
+    FaceIndentation    "Vết lõm mặt trước"
+    Buttons            "4 nút"
+    Size               "Kích thước"
+    Scale              "Tỷ lệ"
+    2Buttons           "2 nút"
+    DPad               "D-Pad"
+    DPad2              "D-Pad tách rời"
+    AnalogStick        "Cần Analog"
+    BigButton          "Nút lớn"
+    SelectButton       "Nút Select"
+    Taper              "Độ thuôn"
+    Shape              "Hình dạng"
+    TouchPad           "Bàn di cảm ứng"
+    MiddleHandle       "Tay nắm giữa"
+    Length             "Chiều dài"
+    Console            "Console"
+    BottomCurve        "Độ cong đáy"
+    TopCurve           "Độ cong đỉnh"
+    Skew               "Độ nghiêng"
+    Inset              "Lõm vào"
+    Step               "Bậc"
+    MiddleMod          "Hệ số phần giữa"
+    MiddleWidth        "Chiều rộng giữa"
+    ControllerInsert   "Khe cắm tay cầm"
+    CellPhone          "Điện thoại di động"
+    ScreenWidth        "Chiều rộng màn hình"
+    ScreenHeight       "Chiều cao màn hình"
+    ScreenPlacement    "Vị trí màn hình"
+    CurveSide          "Độ cong cạnh"
+    CurveBottom        "Độ cong đáy"
+    BulgeTop           "Độ phồng đỉnh"
+    BulgeFront         "Độ phồng trước"
+    RoundedBack        "Mặt sau bo tròn"
+    Bumps              "Các chỗ lồi"
+    KeyHeight          "Chiều cao phím"
+    Bend2              "Độ uốn 2"
+    KeyScale           "Tỷ lệ phím"
+    Bevels             "Vát cạnh"
+    Elliptical         "Hình elip"
+    Antenna            "Ăng-ten"
+    Thin               "Mỏng"
+    Flat               "Phẳng"
+    SmartPhone         "Điện thoại thông minh"
+    CurveBack          "Độ cong mặt sau"
+    SoftCorners        "Góc mềm"
+    BezelThickness     "Độ dày viền"
+    RoundedEdge        "Cạnh bo tròn"
+    Bezel              "Viền"
+    ScreenHeightBottom "Chiều cao màn hình dưới"
+    ScreenHeightTop    "Chiều cao màn hình trên"
+    Notch              "Tai thỏ"
+    NotchWidth         "Chiều rộng tai thỏ"
+    OldConsole         "Console cũ"
+    BottomTaper        "Độ thuôn đáy"
+    TopTaper           "Độ thuôn đỉnh"
+    BackBump           "Chỗ lồi mặt sau"
+    Belt               "Đai"
+    Slope              "Độ dốc"
+    }
